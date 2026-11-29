@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 2, Page 1, Line 12, Pos (19,0)
 #. Condition (Actor Name = A)
@@ -40,7 +40,7 @@ msgstr ""
 #. ChangeHeroName (Actor 10)
 msgctxt "actors.name"
 msgid "A"
-msgstr ""
+msgstr "冷"
 
 #. ID 2, Page 1, Line 15, Pos (19,0)
 #. Condition (Actor Name = aruben)

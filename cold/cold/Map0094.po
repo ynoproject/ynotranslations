@@ -10,11 +10,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 14, Page 1, Line 14, Pos (10,9)
 msgid "                       RUIN"
-msgstr "                       COLD"
+msgstr "                       FRIO"
 
 #. ID 14, Page 1, Line 23, Pos (10,9)
 msgid "                       COLD"
@@ -22,8 +22,8 @@ msgstr "                       COLD"
 
 #. ID 14, Page 1, Line 32, Pos (10,9)
 msgid "                       HOME"
-msgstr "                       COLD"
+msgstr "                       FRED"
 
 #. ID 14, Page 1, Line 42, Pos (10,9)
 msgid "                       GAME"
-msgstr "                       COLD"
+msgstr "                       KYLA"
