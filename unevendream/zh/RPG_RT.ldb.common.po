@@ -9,9 +9,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 9, Line 14
 msgid "                  *Fast Forward*"
@@ -50,7 +49,7 @@ msgid "                      *Seer*"
 msgstr "                      *先知*"
 
 #. ID 9, Line 50
-msgid "                      *Hood*"
+msgid "                     *Hoodie*"
 msgstr "                      *兜帽*"
 
 #. ID 9, Line 54
@@ -61,55 +60,83 @@ msgstr "                      *插头*"
 msgid "                      *Mouth*"
 msgstr "                       *嘴*"
 
-#. ID 9, Line 64
+#. ID 9, Line 62
+msgid "                      *Wither*"
+msgstr ""
+
+#. ID 9, Line 66
+msgid "                     *Teapot*"
+msgstr ""
+
+#. ID 9, Line 70
+msgid "                   *Marshmallow*"
+msgstr ""
+
+#. ID 9, Line 74
+msgid "                   *Color Split*"
+msgstr ""
+
+#. ID 9, Line 78
+msgid "                      *Raincoat*"
+msgstr ""
+
+#. ID 9, Line 84
 msgid "                      *Star*"
 msgstr "                      *星星*"
 
-#. ID 9, Line 68
+#. ID 9, Line 88
 msgid "                    *Music Box*"
 msgstr "                     *音乐盒*"
 
-#. ID 9, Line 72
+#. ID 9, Line 92
 msgid "                *Lily of the Valley*"
 msgstr "                      *铃兰*"
 
-#. ID 9, Line 76
+#. ID 9, Line 96
 msgid "                      *Cape*"
 msgstr "                      *披风*"
 
-#. ID 9, Line 80
+#. ID 9, Line 100
 msgid "                    *UV Light*"
 msgstr "                    *紫外线灯*"
 
-#. ID 9, Line 84
+#. ID 9, Line 104
 msgid "                    *Sunflower*"
 msgstr "                     *向日葵*"
 
-#. ID 9, Line 88
+#. ID 9, Line 108
 msgid "                    *Nightcap*"
 msgstr "                      *睡帽*"
 
-#. ID 9, Line 92
+#. ID 9, Line 112
 msgid "                    *Butterfly*"
 msgstr "                      *蝴蝶*"
 
-#. ID 9, Line 96
+#. ID 9, Line 116
 msgid "                    *Mermaid*"
 msgstr "                      *人鱼*"
 
-#. ID 9, Line 100
+#. ID 9, Line 120
 msgid "                    *Sidetail*"
 msgstr "                     *侧马尾*"
 
-#. ID 9, Line 104
+#. ID 9, Line 124
 msgid "                     *Origami*"
 msgstr "                      *折纸*"
 
-#. ID 9, Line 108
+#. ID 9, Line 128
 msgid "                      *Cyber*"
 msgstr "                      *网络*"
 
-#. ID 14, Line 4
+#. ID 9, Line 132
+msgid "                      *Snail*"
+msgstr ""
+
+#. ID 9, Line 136
+msgid "                   *Sandcastle*"
+msgstr ""
+
+#. ID 14, Line 3
 #. Choice (4 options)
 msgid ""
 "\\>Player Speed\n"
@@ -122,7 +149,7 @@ msgstr ""
 "\\>第二页\n"
 "\\>退出"
 
-#. ID 14, Line 6
+#. ID 14, Line 5
 #. Choice (4 options)
 msgid ""
 "\\><<<< - MAXIMUM SPEED\n"
@@ -135,7 +162,7 @@ msgstr ""
 "\\><< - 二倍速\n"
 "\\>< - 正常速度"
 
-#. ID 14, Line 30
+#. ID 14, Line 29
 #. Choice (2 options)
 msgid ""
 "Special Locations\n"
@@ -144,7 +171,7 @@ msgstr ""
 "特殊地点\n"
 "自定义"
 
-#. ID 14, Line 32
+#. ID 14, Line 31
 #. Choice (4 options)
 msgid ""
 "Debug Room\n"
@@ -153,20 +180,28 @@ msgid ""
 "Before Video Game Worlds"
 msgstr ""
 
-#. ID 14, Line 40
+#. ID 14, Line 39
 #. Choice (2 options)
-#. ID 14, Line 56
+#. ID 14, Line 55
 #. Choice (2 options)
 msgid ""
 "Kubo\n"
 "Totsu"
 msgstr ""
 
-#. ID 14, Line 92
+#. ID 14, Line 91
+#. ID 108, Line 118
+#. ID 108, Line 160
+#. ID 108, Line 203
+#. ID 108, Line 305
 msgid "\\>Your current location is Map \\V[0005] X \\V[0006] Y \\V[0007]."
 msgstr "\\>您当前所在地图位置在 \\V[0005] X \\V[0006] Y \\V[0007]."
 
-#. ID 14, Line 93
+#. ID 14, Line 92
+#. ID 108, Line 119
+#. ID 108, Line 161
+#. ID 108, Line 204
+#. ID 108, Line 306
 msgid ""
 "\\>M: XXXX X: XXX Y: XXX\n"
 "\\>Enter your map #:"
@@ -174,7 +209,8 @@ msgstr ""
 "\\>M: XXXX X: XXX Y: XXX\n"
 "\\>输入地图id:"
 
-#. ID 14, Line 97
+#. ID 14, Line 96
+#. ID 108, Line 310
 msgid ""
 "\\>M: \\V[0009] X: XXX Y: XXX\n"
 "\\>Enter your map X:"
@@ -182,7 +218,8 @@ msgstr ""
 "\\>M: \\V[0009] X: XXX Y: XXX\n"
 "\\>输入地图X坐标:"
 
-#. ID 14, Line 106
+#. ID 14, Line 105
+#. ID 108, Line 319
 msgid ""
 "\\>M: \\V[0009] X: \\V[0010] Y: XXX\n"
 "\\>Enter your map Y:"
@@ -203,22 +240,28 @@ msgstr ""
 "\\>屏幕重定位\n"
 "\\>标题界面"
 
-#. ID 19, Line 73
-#. ID 19, Line 97
-msgid "Quick Effect 1 is not set."
-msgstr "快捷效果1未设定."
+#. ID 19, Line 121
+msgid "Quick effect check thing 1"
+msgstr ""
 
-#. ID 19, Line 84
-#. ID 19, Line 108
-msgid "Quick Effect 2 is not set."
-msgstr "快捷效果2未设定."
-
-#. ID 77, Line 203
+#. ID 77, Line 219
 #. Contains choice at line 2 (2 options)
 msgid "Switch characters?"
 msgstr "切换角色?"
 
-#. ID 77, Line 204
+#. ID 77, Line 220
+#. Choice (2 options, embedded in a message)
+#. ID 108, Line 303
+#. Choice (2 options, embedded in a message)
+#. ID 108, Line 465
+#. Choice (2 options, embedded in a message)
+#. ID 110, Line 541
+#. Choice (2 options, embedded in a message)
+#. ID 110, Line 561
+#. Choice (2 options, embedded in a message)
+#. ID 110, Line 582
+#. Choice (2 options, embedded in a message)
+#. ID 115, Line 1143
 #. Choice (2 options, embedded in a message)
 msgid ""
 "Yes\n"
@@ -227,18 +270,17 @@ msgstr ""
 "是\n"
 "否"
 
-#. ID 77, Line 372
-#. ID 77, Line 383
+#. ID 77, Line 413
 msgid "(Work in progress!)"
 msgstr "(施工中!)"
 
-#. ID 77, Line 391
+#. ID 77, Line 438
 #. Choice (1 options)
 msgid "Quick Effects"
 msgstr "快捷效果"
 
-#. ID 77, Line 397
-#. ID 77, Line 447
+#. ID 77, Line 444
+#. ID 77, Line 494
 msgid ""
 "Quick Effect 1 is not set.\n"
 "Quick Effect 2 is not set."
@@ -246,8 +288,8 @@ msgstr ""
 "快捷效果1未设定.\n"
 "快捷效果2未设定."
 
-#. ID 77, Line 401
-#. ID 77, Line 451
+#. ID 77, Line 448
+#. ID 77, Line 498
 msgid ""
 "Quick Effect 1 is not set.\n"
 "Quick Effect 2 is set."
@@ -255,8 +297,8 @@ msgstr ""
 "快捷效果1未设定.\n"
 "快捷效果2已设定."
 
-#. ID 77, Line 408
-#. ID 77, Line 458
+#. ID 77, Line 455
+#. ID 77, Line 505
 msgid ""
 "Quick Effect 1 is set.\n"
 "Quick Effect 2 is not set."
@@ -264,8 +306,8 @@ msgstr ""
 "快捷效果1已设定.\n"
 "快捷效果2未设定."
 
-#. ID 77, Line 412
-#. ID 77, Line 462
+#. ID 77, Line 459
+#. ID 77, Line 509
 msgid ""
 "Quick Effect 1 is set.\n"
 "Quick Effect 2 is set."
@@ -273,9 +315,9 @@ msgstr ""
 "快捷效果1已设定.\n"
 "快捷效果2已设定."
 
-#. ID 77, Line 418
+#. ID 77, Line 465
 #. Choice (2 options)
-#. ID 77, Line 468
+#. ID 77, Line 515
 #. Choice (2 options)
 msgid ""
 "Modify Quick Effect 1\n"
@@ -284,33 +326,2286 @@ msgstr ""
 "修改快捷效果1\n"
 "修改快捷效果1"
 
-#. ID 77, Line 420
-#. ID 77, Line 430
-#. ID 77, Line 470
-#. ID 77, Line 480
+#. ID 77, Line 467
+#. ID 77, Line 477
+#. ID 77, Line 517
+#. ID 77, Line 527
 msgid "Select your preferred quick effect."
 msgstr "选择你喜欢的快捷效果."
 
-#. ID 77, Line 426
-#. ID 77, Line 476
+#. ID 77, Line 473
+#. ID 77, Line 523
 msgid "Quick Effect 1 set."
 msgstr "快捷效果1已设定."
 
-#. ID 77, Line 436
-#. ID 77, Line 486
+#. ID 77, Line 483
+#. ID 77, Line 533
 msgid "Quick Effect 2 set."
 msgstr "快捷效果2已设定."
-
-#. ID 87, Line 21
-#. ID 89, Line 21
-#. ID 89, Line 51
-#. ID 89, Line 63
-msgid "how did you manage to do this?"
-msgstr "你是如何做到这一点的？"
 
 #. ID 105, Line 15
 #. ID 105, Line 32
 #. ID 105, Line 39
-#. ID 105, Line 238
+#. ID 105, Line 294
 msgid "\\$\\|\\^"
+msgstr ""
+
+#. ID 108, Line 109
+#. Contains choice at line 2 (3 options)
+msgid "Current quick teleport 1: \\V[0713] X \\V[0716] Y \\V[0719]."
+msgstr ""
+
+#. ID 108, Line 110
+#. Choice (3 options, embedded in a message)
+#. ID 108, Line 152
+#. Choice (3 options, embedded in a message)
+#. ID 108, Line 195
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Teleport\n"
+"Set\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 123
+msgid ""
+"\\>M: \\V[0713] X: XXX Y: XXX\n"
+"\\>Enter your map X:"
+msgstr ""
+
+#. ID 108, Line 132
+msgid ""
+"\\>M: \\V[0713] X: \\V[0716] Y: XXX\n"
+"\\>Enter your map Y:"
+msgstr ""
+
+#. ID 108, Line 151
+#. Contains choice at line 2 (3 options)
+msgid "Current quick teleport 2: \\V[0714] X \\V[0717] Y \\V[0720]."
+msgstr ""
+
+#. ID 108, Line 165
+msgid ""
+"\\>M: \\V[0714] X: XXX Y: XXX\n"
+"\\>Enter your map X:"
+msgstr ""
+
+#. ID 108, Line 174
+msgid ""
+"\\>M: \\V[0714] X: \\V[0717] Y: XXX\n"
+"\\>Enter your map Y:"
+msgstr ""
+
+#. ID 108, Line 194
+#. Contains choice at line 2 (3 options)
+msgid "Current quick teleport 3: \\V[0715] X \\V[0718] Y \\V[0721]."
+msgstr ""
+
+#. ID 108, Line 208
+msgid ""
+"\\>M: \\V[0715] X: XXX Y: XXX\n"
+"\\>Enter your map X:"
+msgstr ""
+
+#. ID 108, Line 217
+msgid ""
+"\\>M: \\V[0715] X: \\V[0718] Y: XXX\n"
+"\\>Enter your map Y:"
+msgstr ""
+
+#. ID 108, Line 236
+msgid "Preset locations:"
+msgstr ""
+
+#. ID 108, Line 238
+#. Choice (4 options)
+msgid ""
+"Debug Room\n"
+"Nexuses\n"
+"Bedrooms (real)\n"
+"Page 2 ->"
+msgstr ""
+
+#. ID 108, Line 244
+#. Choice (3 options)
+#. ID 108, Line 259
+#. Choice (3 options)
+msgid ""
+"Kubo\n"
+"Totsu\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 274
+#. Choice (3 options)
+msgid ""
+"Before VG worlds\n"
+"<- Page 1\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 302
+#. Contains choice at line 2 (2 options)
+msgid "Do you want to teleport to a specific spot?"
+msgstr ""
+
+#. ID 108, Line 351
+msgid "Map scroll unlocked."
+msgstr ""
+
+#. ID 108, Line 370
+msgid "Change your money amount:"
+msgstr ""
+
+#. ID 108, Line 371
+#. Choice (4 options)
+msgid ""
+"Set\n"
+"Add\n"
+"Remove\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 373
+msgid "Money to set:"
+msgstr ""
+
+#. ID 108, Line 381
+msgid "Money to add:"
+msgstr ""
+
+#. ID 108, Line 388
+msgid "Money to remove:"
+msgstr ""
+
+#. ID 108, Line 405
+#. Contains choice at line 2 (3 options)
+msgid "Change all effects:"
+msgstr ""
+
+#. ID 108, Line 406
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Locked\n"
+"Unlocked\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 442
+#. Contains choice at line 2 (3 options)
+msgid "Weather options:"
+msgstr ""
+
+#. ID 108, Line 443
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Reset\n"
+"Turn off\n"
+"Back"
+msgstr ""
+
+#. ID 108, Line 464
+#. Contains choice at line 2 (2 options)
+msgid "Return to main menu?"
+msgstr ""
+
+#. ID 110, Line 303
+#. Choice (2 options)
+msgid ""
+"Silent wallpaper notification\n"
+"Back"
+msgstr ""
+
+#. ID 110, Line 306
+msgid "New wallpaper notifications are now REGULAR."
+msgstr ""
+
+#. ID 110, Line 311
+msgid "New wallpaper notifications are now SILENT."
+msgstr ""
+
+#. ID 110, Line 539
+#. Contains choice at line 3 (2 options)
+#. ID 110, Line 559
+#. Contains choice at line 3 (2 options)
+#. ID 110, Line 580
+#. Contains choice at line 3 (2 options)
+msgid ""
+"Previewing...\n"
+"Are you sure?"
+msgstr ""
+
+#. ID 112, Line 1
+#. Contains choice at line 3 (2 options)
+msgid ""
+"Menu graphic preview\n"
+"Standard - \\C[1]Highlights\\C[0] - \\C[3]Disabled\\C[0]"
+msgstr ""
+
+#. ID 112, Line 3
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Accept\n"
+"Cancel"
+msgstr ""
+
+#. ID 112, Line 13
+#. Contains choice at line 2 (2 options)
+msgid "Select menu sounds"
+msgstr ""
+
+#. ID 112, Line 14
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Default\n"
+"Angel"
+msgstr ""
+
+#. ID 113, Line 15
+msgid "                   Menu Type : 0"
+msgstr ""
+
+#. ID 113, Line 26
+msgid "                   Menu Type : 4"
+msgstr ""
+
+#. ID 113, Line 37
+msgid "                   Menu Type : 5"
+msgstr ""
+
+#. ID 113, Line 48
+msgid "                   Menu Type : 6"
+msgstr ""
+
+#. ID 113, Line 59
+msgid "                   Menu Type : 7"
+msgstr ""
+
+#. ID 113, Line 70
+msgid "                   Menu Type : 8"
+msgstr ""
+
+#. ID 113, Line 81
+msgid "                   Menu Type : 9"
+msgstr ""
+
+#. ID 113, Line 92
+msgid "                   Menu Type : 10"
+msgstr ""
+
+#. ID 113, Line 103
+msgid "                   Menu Type : 11"
+msgstr ""
+
+#. ID 115, Line 26
+#. Condition (Actor Name = BOGUS)
+msgctxt "actors.name"
+msgid "BOGUS"
+msgstr ""
+
+#. ID 115, Line 371
+#. ID 117, Line 9
+msgid "Unlocking BGM \\v[2297], variation \\v[2298]."
+msgstr ""
+
+#. ID 115, Line 485
+#. ID 115, Line 1134
+#. ID 117, Line 123
+#. ID 123, Line 123
+msgid ""
+"BGMs unlocked: \\v[2277] / \\v[2279]\n"
+"Variations unlocked: \\v[2278] / \\v[2280]"
+msgstr ""
+
+#. ID 115, Line 1116
+msgid "Jump to:"
+msgstr ""
+
+#. ID 115, Line 1142
+#. Contains choice at line 2 (2 options)
+msgid "Set currently playing track as the PC BGM?"
+msgstr ""
+
+#. ID 116, Line 3
+msgid ""
+"fd-title\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 8
+msgid ""
+"fd-safe\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 14
+msgid ""
+"fd-save\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 19
+msgid ""
+"maple-save-musicbox\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 26
+msgid ""
+"080412_051514_d50\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 31
+msgid ""
+"120619_182608\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 36
+msgid ""
+"070916_xxxx27_R09\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 41
+msgid ""
+"fd-crystale\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 46
+msgid ""
+"fd-karasfield\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 51
+msgid ""
+"fd-sleep\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 56
+msgid ""
+"olmmusic1\n"
+"by olm"
+msgstr ""
+
+#. ID 116, Line 62
+msgid ""
+"olmmusic_cavenormal\n"
+"by olm"
+msgstr ""
+
+#. ID 116, Line 67
+msgid ""
+"olmmusic_cavecorrupt\n"
+"by olm"
+msgstr ""
+
+#. ID 116, Line 75
+msgid ""
+"Question Mark - Death Lullaby\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 80
+#. ID 116, Line 85
+msgid ""
+"Question Mark - Death Lullabyreversed\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 92
+msgid ""
+"170515__devlab__forest-ambient-01-loop\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 98
+msgid ""
+"Question Mark - Way of the Mime 2\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 102
+msgid ""
+"Question Mark - Way of the Mime 1\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 109
+msgid ""
+"Question Mark - Cold Ancient Cosmic Metal \n"
+"Chord\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 115
+msgid ""
+"fd-broken1\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 120
+msgid ""
+"OutlanderS3S-Rolling Waves\n"
+"by OutlanderS3S"
+msgstr ""
+
+#. ID 116, Line 126
+msgid ""
+"OutlanderS3S-trickle1\n"
+"by OutlanderS3S"
+msgstr ""
+
+#. ID 116, Line 131
+msgid ""
+"OutlanderS3S-trickle2\n"
+"by OutlanderS3S"
+msgstr ""
+
+#. ID 116, Line 138
+msgid ""
+"Milica_BGM1\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 143
+msgid ""
+"Milica_BGM4\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 148
+msgid ""
+"Question Mark-Dirty Cyan and Bloody Red\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 153
+msgid ""
+"fd-296-04\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 158
+msgid ""
+"fd-296-02\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 163
+msgid ""
+"Question Mark - Way of the Dreamy Mime\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 169
+msgid ""
+"Milica_BGM2\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 174
+#. ID 116, Line 179
+msgid ""
+"Milica_BGM2-Backbeat\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 187
+msgid ""
+"FD-neonpark\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 192
+msgid ""
+"FD-neonpark2\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 199
+msgid ""
+"Nexus-craziness\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 204
+msgid ""
+"Question Mark - Fabricamento\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 209
+msgid ""
+"Question Mark - Estrada\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 214
+msgid ""
+"Question Mark - 78 Skidoo\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 219
+msgid ""
+"FD-errorsine\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 225
+msgid ""
+"fd-sepiaL\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 230
+msgid ""
+"fd-sepia\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 237
+msgid ""
+"Jojogape - Light Breeze\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 242
+msgid ""
+"Jojogape - Oil Paint Sky\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 247
+msgid ""
+"Nexus-bgm013\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 252
+msgid ""
+"Nexus-bgm013-1\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 257
+msgid ""
+"Jojogape - Sea of Static\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 263
+msgid ""
+"Jojogape - Acid Waves 2\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 268
+msgid ""
+"Jojogape - Acid Waves 2 back\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 275
+msgid ""
+"EBroxas-Starfields\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 280
+msgid ""
+"Nexus-bgm007\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 285
+msgid ""
+"Nexus-bgm005\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 290
+msgid ""
+"EBroxas72-Ominus\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 295
+msgid ""
+"Question Mark - cerebisected \n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 300
+msgid ""
+"QMark-BGMWhat\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 305
+msgid ""
+"QMark-PaleLavenderColored\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 310
+msgid ""
+"QMark-PaleLavenderScented\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 315
+msgid ""
+"001247xFD-00\n"
+"by 001247 and patbytes"
+msgstr ""
+
+#. ID 116, Line 320
+msgid ""
+"fd-0112\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 325
+msgid ""
+"Nexus-bgm006\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 330
+msgid ""
+"Nexus-bgm020a\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 335
+msgid ""
+"Nexus-bgm020\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 340
+msgid ""
+"fd-10002\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 345
+msgid ""
+"Ebroxas-back\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 350
+msgid ""
+"Milica_BGM6\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 355
+msgid ""
+"Milica_BGM3\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 360
+msgid ""
+"1247-YM2612-001\n"
+"by 001247"
+msgstr ""
+
+#. ID 116, Line 366
+msgid ""
+"Nexus-bgm021\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 370
+msgid ""
+"Nexus-bgm021a\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 377
+msgid ""
+"TK-1-CrystallineDream\n"
+"by ZLD"
+msgstr ""
+
+#. ID 116, Line 382
+msgid ""
+"Nexus-bgm014\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 387
+msgid ""
+"EBroxas-Snowy-town\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 392
+msgid ""
+"Ebroxas-NPC song\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 398
+msgid ""
+"EBroxas-Snow-inside\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 403
+msgid ""
+"EBroxas72-Snow1\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 408
+msgid ""
+"EBroxas72-Snow2\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 415
+msgid ""
+"EBroxas72-Waltz\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 420
+msgid ""
+"EBroxas-clock\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 425
+msgid ""
+"400862_bobv2_film-01\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 430
+msgid ""
+"EBroxas72-Horse\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 435
+msgid ""
+"EBroxas72-church\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 440
+msgid ""
+"1247-mystical\n"
+"by 001247"
+msgstr ""
+
+#. ID 116, Line 445
+msgid ""
+"EBroxas-Churche\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 450
+msgid ""
+"EBroxas-forest_normal\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 455
+msgid ""
+"EBroxas-Cliffs\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 460
+msgid ""
+"EBroxas-Eye-forest-Remix\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 465
+msgid ""
+"Ebroxas-forest-scary-slow2\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 470
+msgid ""
+"EBroxas-seers-room (1)\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 475
+msgid ""
+"Nexus-crazinessb\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 480
+msgid ""
+"Nexus-bgm014b\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 485
+msgid ""
+"EBroxas-purple town outside\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 490
+msgid ""
+"EBroxas-angel\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 495
+msgid ""
+"EBroxas-Nexus-13remix\n"
+"by Nexus, remix by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 500
+msgid ""
+"EBroxas-Sky-islands\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 505
+msgid ""
+"EBroxas-Dojo\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 510
+msgid ""
+"Ebroxas-Doodle-world\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 515
+msgid ""
+"fd-zaku\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 520
+msgid ""
+"sniperbob-boardonmyheadHAHA\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 525
+msgid ""
+"sniperbob-chipstuckinthroat\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 530
+msgid ""
+"sniperbob-pencilinmynose\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 535
+msgid ""
+"Ebroxas-BGM-4\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 540
+msgid ""
+"fd-296_05\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 545
+msgid ""
+"sniperbob-teratoma\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 550
+msgid ""
+"sniperbob-braincannibal\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 555
+msgid ""
+"sniperbob-fingerbitingoff\n"
+"by sniperbob"
+msgstr ""
+
+#. ID 116, Line 560
+msgid ""
+"Jojogape - Acid Waves\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 565
+msgid ""
+"fd-tone3\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 570
+msgid ""
+"Ebroxas-Omonu\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 575
+msgid ""
+"ebroxas-8bit-1\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 580
+msgid ""
+"Ebroxas-8bit-2\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 585
+msgid ""
+"EBroxas-8bit-3\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 590
+msgid ""
+"QMark-Neneon\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 595
+msgid ""
+"QMark-Pipeswithgrass\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 601
+msgid ""
+"QMark-AstrallSky\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 606
+msgid ""
+"QMark-PastelSky\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 613
+msgid ""
+"QMark-NaturalArcadea\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 619
+msgid ""
+"QMark-NeonVillage\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 624
+msgid ""
+"QMark-NeonVillageTWO\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 631
+msgid ""
+"QMark-Musicboxperiod\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 636
+msgid ""
+"stylzm-wasteland\n"
+"by stylzm"
+msgstr ""
+
+#. ID 116, Line 641
+msgid ""
+"gummy-waynesworld2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 646
+msgid ""
+"gummy-sleepdeprived2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 651
+msgid ""
+"stylzm-machinery1\n"
+"by stylzm"
+msgstr ""
+
+#. ID 116, Line 656
+msgid ""
+"fd-0044\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 661
+msgid ""
+"Hashtag_underscore_abyss_ejay\n"
+"by #_"
+msgstr ""
+
+#. ID 116, Line 666
+msgid ""
+"EBroxas-Void-Murals\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 671
+msgid ""
+"Car Driving-SoundBible.com-923766101\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 676
+msgid ""
+"EBroxas-Dudecomplex\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 681
+msgid ""
+"Ebroxas-globe5\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 686
+msgid ""
+"Ebroxas-backwardspiano\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 691
+msgid ""
+"EBroxas72-Totsu-grave\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 696
+msgid ""
+"fd-noisewhite\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 701
+msgid ""
+"fd-midi9\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 706
+msgid ""
+"EBroxas-Starplusejapan\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 711
+msgid ""
+"Rindre-008a That Night I Saw\n"
+"by Rindre"
+msgstr ""
+
+#. ID 116, Line 716
+msgid ""
+"Jojogape - Shivers\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 721
+msgid ""
+"gummy-strange_ambience2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 726
+msgid ""
+"Nexus-dadladladladla1\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 731
+msgid ""
+"Nexus-playplayce2_edit\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 737
+msgid ""
+"nexus-germz\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 742
+msgid ""
+"nexus-germz2\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 750
+#. ID 116, Line 760
+msgid ""
+"nexus-playplayce4\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 755
+msgid ""
+"nexus-playplayce5\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 767
+msgid ""
+"Nexus-sunflower\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 772
+msgid ""
+"Nexus-bgm009\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 777
+msgid ""
+"nexus-bgm026\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 783
+msgid ""
+"nexus-bgm028 without noise\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 788
+#. ID 116, Line 793
+msgid ""
+"nexus-bgm028\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 800
+msgid ""
+"Nexus-bgm003\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 805
+msgid ""
+"maple-spacey\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 810
+msgid ""
+"maple-vwoom\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 815
+msgid ""
+"maple-bubbly\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 820
+msgid ""
+"maple-loop3\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 825
+msgid ""
+"maple-shroom\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 831
+msgid ""
+"maple-seaside\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 836
+msgid ""
+"maple-seaside2\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 843
+msgid ""
+"maple-nightly\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 848
+msgid ""
+"fd-0831c\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 853
+msgid ""
+"Milica_BGM5\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 858
+msgid ""
+"fd-1216b\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 863
+msgid ""
+"Jojogape - Inside the Bell\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 868
+msgid ""
+"Jojogape - Rosetta\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 873
+msgid ""
+"Jojogape - Nothing Means\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 878
+msgid ""
+"Jojogape - Oxygen Wall\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 883
+msgid ""
+"Jojogape - Pre\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 888
+msgid ""
+"Jojogape - Organism\n"
+"by Jojogape"
+msgstr ""
+
+#. ID 116, Line 893
+msgid ""
+"fd-noisefreeze\n"
+"by FD"
+msgstr ""
+
+#. ID 116, Line 898
+msgid ""
+"Question Mark - oncologic\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 903
+msgid ""
+"Ebroxas-Flight\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 908
+msgid ""
+"Nexus-bgm023\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 913
+msgid ""
+"Nexus-bgm030-8000\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 918
+msgid ""
+"maple-elecwaters\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 923
+msgid ""
+"fd-220121\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 928
+msgid ""
+"Milica_BGM7\n"
+"by Milica"
+msgstr ""
+
+#. ID 116, Line 933
+msgid ""
+"FD-cyber\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 938
+msgid ""
+"fd-banger1\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 943
+msgid ""
+"nexus-vape_bitcrush\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 948
+msgid ""
+"gummy-eyeball hallway\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 953
+msgid ""
+"gummy-purple hat world thingie2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 958
+msgid ""
+"gummy-lonely waterpark2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 963
+msgid ""
+"gummy-machine in the basement2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 968
+msgid ""
+"gummy-dance babe2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 973
+msgid ""
+"gummy-duck hallway2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 978
+msgid ""
+"gummy-pink desert2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 983
+msgid ""
+"gummy-bumblebee cafe\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 988
+msgid ""
+"gummy-blue lovers4\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 993
+msgid ""
+"gummy-I HAVE AWOKEN2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 998
+msgid ""
+"gummy-cybercityscape\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1003
+msgid ""
+"fd-noisebrown\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1008
+msgid ""
+"gummy-lockerroomsdotexe\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1013
+msgid ""
+"gummy-joj piano2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1019
+#. ID 116, Line 1034
+msgid ""
+"gummy-freaking epic rave2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1024
+#. ID 116, Line 1029
+msgid ""
+"gummy-freaking epic rave lowpass2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1041
+msgid ""
+"gummy-hexagon_land2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1046
+msgid ""
+"gummy-smiling ocean\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1051
+msgid ""
+"gummy-ominous factory2\n"
+"by gummy"
+msgstr ""
+
+#. ID 116, Line 1056
+msgid ""
+"fd-296_01\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1062
+msgid ""
+"Ebroxas-color-Void\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1067
+#. ID 116, Line 1072
+msgid ""
+"EBroxas72-Grinds\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1079
+msgid ""
+"nexus-fairy_LHZ\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1084
+msgid ""
+"Ebroxas-crater\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1089
+msgid ""
+"EBroxas-water-Palace\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1094
+msgid ""
+"ForestDecoHighrise\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1099
+msgid ""
+"ForestDecoParking\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1104
+msgid ""
+"ForestDecoMetro\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1109
+msgid ""
+"ForestDecoHallway\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1114
+msgid ""
+"lapis mus_moonside\n"
+"by River"
+msgstr ""
+
+#. ID 116, Line 1119
+msgid ""
+"lapis mus_symmetry\n"
+"by River"
+msgstr ""
+
+#. ID 116, Line 1124
+msgid ""
+"fd-midi3\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1129
+msgid ""
+"fd-airconditioner\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1134
+msgid ""
+"Lattex-ambient3\n"
+"by Lattex"
+msgstr ""
+
+#. ID 116, Line 1139
+msgid ""
+"lapis mus_snail\n"
+"by River"
+msgstr ""
+
+#. ID 116, Line 1144
+msgid ""
+"lapis mus_musicbox\n"
+"by River"
+msgstr ""
+
+#. ID 116, Line 1149
+msgid ""
+"ZLD-Stars\n"
+"by ZLD"
+msgstr ""
+
+#. ID 116, Line 1154
+msgid ""
+"ZLD-Mall-1\n"
+"by ZLD"
+msgstr ""
+
+#. ID 116, Line 1159
+msgid ""
+"ZLD-ErrorScreen\n"
+"by ZLD"
+msgstr ""
+
+#. ID 116, Line 1164
+msgid ""
+"ZLD-Mall_SAFE\n"
+"by ZLD"
+msgstr ""
+
+#. ID 116, Line 1169
+msgid ""
+"maple-whistle\n"
+"by maple"
+msgstr ""
+
+#. ID 116, Line 1174
+msgid ""
+"QMark-BubblesAmb\n"
+"by QMark"
+msgstr ""
+
+#. ID 116, Line 1179
+msgid ""
+"fd-title2\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1184
+msgid ""
+"julius-foxfortress\n"
+"by julius"
+msgstr ""
+
+#. ID 116, Line 1189
+msgid ""
+"julius-throneroom\n"
+"by julius"
+msgstr ""
+
+#. ID 116, Line 1194
+msgid ""
+"julius-submergedchains\n"
+"by julius"
+msgstr ""
+
+#. ID 116, Line 1199
+msgid ""
+"Nexus-den of the dead\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1204
+msgid ""
+"fd-003f\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1209
+msgid ""
+"HRTDRN-green borderline\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1214
+msgid ""
+"HRTDRN-RunBGM\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1219
+msgid ""
+"HRTDRN-star lake\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1224
+msgid ""
+"HRTDRN-knight world\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1229
+msgid ""
+"HRTDRN-CrystalCaves\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1234
+msgid ""
+"HRTDRN-lakes\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1239
+msgid ""
+"HRTDRN-Secret Woods\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1244
+msgid ""
+"HRTDRN-Realm of Giants\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1249
+msgid ""
+"HRTDRN-Long Forgotten Depths\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1254
+msgid ""
+"HRTDRN-monstrous hall\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1259
+msgid ""
+"HRTDRN-henderson Lake\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1264
+msgid ""
+"HRTDRN-Short Star Lake Loop\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1269
+msgid ""
+"Ethereal Blossom v1\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1274
+msgid ""
+"Synthwave Central v2\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1279
+msgid ""
+"BluBitSong\n"
+"by BluBiscuit"
+msgstr ""
+
+#. ID 116, Line 1284
+msgid ""
+"Broken Seagull A\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1289
+msgid ""
+"Broken Seagull B\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1294
+msgid ""
+"Bubble Lounge v2\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1299
+msgid ""
+"Heaven Is A Compressed Place\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1304
+msgid ""
+"Distance-TransitionBubbles\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1309
+msgid ""
+"Distance-Berdplace\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1314
+msgid ""
+"Distance-ShakyHouse\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1319
+msgid ""
+"Distance-HazevilleB\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1324
+msgid ""
+"Distance-Brrreeze\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1329
+msgid ""
+"Distance-IncomingCategory\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1334
+msgid ""
+"arcturus-recovery\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1339
+msgid ""
+"ForestFestivalOrator\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1344
+msgid ""
+"ForestFestivalOracle\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1349
+msgid ""
+"ForestFestivalPosters\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1354
+msgid ""
+"ForestFestivalDressing\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1359
+msgid ""
+"ForestFestivalGod\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1364
+msgid ""
+"ForestFestivalEmpty\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1369
+msgid ""
+"ForestFestivalProcession\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1374
+msgid ""
+"ForestFestivalSpin\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1379
+msgid ""
+"ForestFestivalWorks\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1384
+msgid ""
+"arcturus-abandonedhouse\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1389
+msgid ""
+"arcturus-dinky\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1394
+msgid ""
+"loop_117\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 1400
+msgid ""
+"BellWoods\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1405
+msgid ""
+"BellWoods2\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1410
+msgid ""
+"BellWoods3\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1415
+msgid ""
+"BellWoods4\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1420
+msgid ""
+"BellWoods5\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1428
+msgid ""
+"BellWoods6\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1433
+msgid ""
+"BellWoods7\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1438
+msgid ""
+"BellWoods8\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1443
+msgid ""
+"BellWoods9\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1450
+msgid ""
+"Distance-LargeCloset\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1455
+msgid ""
+"arcturus_book\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1460
+msgid ""
+"arcturus_quiet\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1465
+msgid ""
+"ForestTGardenRadioSecret\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1470
+msgid ""
+"KillbotJadeUI\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1475
+msgid ""
+"KillbotCeramicBeach\n"
+"by Killbot"
+msgstr ""
+
+#. ID 116, Line 1480
+msgid ""
+"FredericChopin-PreludeInEMinor\n"
+"in the public domain\n"
+"composed by Frederic Chopin\n"
+"arranged by Jacob Pearl"
+msgstr ""
+
+#. ID 116, Line 1487
+msgid ""
+"plush1\n"
+"by sleep_eternal"
+msgstr ""
+
+#. ID 116, Line 1492
+msgid ""
+"Distance-Elevendous\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1497
+msgid ""
+"arcturus_23\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1502
+msgid ""
+"nexus_limin1_1_LHZ\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1507
+msgid ""
+"nexus_liminality4\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1512
+msgid ""
+"arcturus_firework\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1517
+msgid ""
+"EBroxas-BGM-2\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1522
+msgid ""
+"EBroxas-BGM-1\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1527
+msgid ""
+"EBroxas72-rainbow2\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1532
+msgid ""
+"Court by slowed down\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1538
+msgid ""
+"EBroxas72-Caregiver\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1543
+msgid ""
+"EBroxas-Caregiver-musicbox\n"
+"by EBroxas72"
+msgstr ""
+
+#. ID 116, Line 1550
+msgid ""
+"nexus_liminal3_LHZ\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1555
+msgid ""
+"nexus-jumpjumpjumpjump\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1560
+msgid ""
+"fd-newshard\n"
+"by patbytes"
+msgstr ""
+
+#. ID 116, Line 1565
+msgid ""
+"nexus-bgm002\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1570
+msgid ""
+"nexus_libre2\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1575
+msgid ""
+"nexus-all hope is lost\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1580
+msgid ""
+"beams1\n"
+"by sleep_eternal"
+msgstr ""
+
+#. ID 116, Line 1585
+msgid ""
+"nexus-liminal5\n"
+"by Nexus"
+msgstr ""
+
+#. ID 116, Line 1590
+msgid ""
+"coolkid_pathaway\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1595
+msgid ""
+"coolkid_flowerfield\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1600
+msgid ""
+"coolkid_intothedepths\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1605
+msgid ""
+"Distance-Raaain\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1610
+msgid ""
+"coolkid_desertion\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1615
+msgid ""
+"mantrabeeg_shoegaze\n"
+"by MantraBeeg"
+msgstr ""
+
+#. ID 116, Line 1620
+msgid ""
+"Distance-HazevilleA\n"
+"by Distance"
+msgstr ""
+
+#. ID 116, Line 1625
+msgid ""
+"coolkid_street\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1630
+msgid ""
+"coolkid_whoami\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1635
+msgid ""
+"fd-title-corrupt\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1640
+msgid ""
+"fd-coolkid-unsafe\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1646
+msgid ""
+"coolkid_runpre\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1651
+msgid ""
+"COOLKID_RUN\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1658
+msgid ""
+"coolkid_oh\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1664
+msgid ""
+"coolkid_balconyofmemories\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1669
+msgid ""
+"coolkid_gardenofmemories\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1676
+msgid ""
+"coolkid_window\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1681
+msgid ""
+"coolkid_memories\n"
+"by CoolKid95"
+msgstr ""
+
+#. ID 116, Line 1686
+msgid ""
+"HRTDRN-remix of old theme\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1692
+msgid ""
+"HRTDRN-autumn loop for uneven dream\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1697
+msgid ""
+"HRTDRN-autumn loop no synth\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1704
+msgid ""
+"HRTDRN-jungle temple wip\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1709
+msgid ""
+"HRTDRN-BEAUTIFUL BUT UNSETTLING\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1714
+msgid ""
+"HRTDRN-westwood\n"
+"by HRTDRN"
+msgstr ""
+
+#. ID 116, Line 1719
+msgid ""
+"arcturus-moderatelyspooky\n"
+"by arcturus"
+msgstr ""
+
+#. ID 116, Line 1724
+msgid ""
+"lights-flicker-on-and-some-\n"
+"electrical-noises-33079\n"
+"\n"
+"Stock sound"
+msgstr ""
+
+#. ID 116, Line 1731
+msgid ""
+"fd-296_05_rev\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+
+#. ID 123, Line 10
+msgid "Locking BGM \\v[2297], variation \\v[2298]."
+msgstr ""
+
+#. ID 125, Line 14
+msgid ""
+"                   !!Warning!!\n"
+"You are currently playing with an outdated save\n"
+"file.\\!\n"
+"Adjusting save data..."
+msgstr ""
+
+#. ID 125, Line 101
+msgid ""
+"Some wallpapers have been replaced.\n"
+"Adjusting..."
+msgstr ""
+
+#. ID 125, Line 128
+msgid ""
+"Some wallpapers have been replaced again.\n"
+"Adjusting..."
+msgstr ""
+
+#. ID 125, Line 153
+msgid "Save update complete!"
 msgstr ""
