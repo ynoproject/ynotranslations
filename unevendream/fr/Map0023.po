@@ -13,15 +13,17 @@ msgstr ""
 "X-Generator: Poedit 3.10\n"
 
 # Those message lines consist of an anti-piracy check intended to prevent the game from being played on sites that reupload games and allow them to be played from a web browser without authorisation.
-#  
+#
 # This check works through an EasyRPG Player limitation depending on the platform (see https://github.com/EasyRPG/Player/issues/2997), where no difference between fullscreen and windowed mode exists, making the game always report as being played in fullscreen mode.
-#  
+#
 # On game boot, the game checks if it is being played in fullscreen mode: if so, it changes the screen mode to windowed mode.
-#  
+#
 # If after that change, the screen mode is still reported as being in fullscreen mode, a battle starts, instantly triggering a defeat, which is followed by said messages.
-#  
+#
 # The check was added in 0.09 Patch 2, although it is disabled (it uses Jump to Label and Label commands to skip over the engine detection code). It likely was/is used for development versions, to prevent their deployment on unauthorised sites (the check is easy to remove, but requires game tampering, which does not go well with game archives).
-#  
+#
+# Since 0.10, it is officially used in public versions.
+#
 # While this code works to prevent the game from being played on a browser platform as it has this limitation, it also affects other EasyRPG Player platforms which lack different screen modes (e.g. Wii, Wii U, 3DS, Switch), potentially hindering testers and players in the process.
 #. ID 1, Page 1, Line 20, Pos (2,13)
 msgid ""
@@ -39,6 +41,22 @@ msgstr ""
 "rendre sur YNOproject, ou téléchargez le jeu\n"
 "depuis notre page itch."
 
-#. ID 1, Page 1, Line 25, Pos (2,13)
+# Provided more details and reworded the whole thing (doesn't make sense to say "there's nothing we can do" when the check was intentionally placed to prevent players).
+#. ID 1, Page 1, Line 24, Pos (2,13)
+msgid ""
+"If this happened on a console, we're sorry.\n"
+"Some ports of easyRPG incorrectly set this off\n"
+"and there's nothing we can do."
+msgstr ""
+"Si cela vous est arrivé, nous en sommes désolés.\n"
+"Les portages homebrew de l'EasyRPG Player\n"
+"déclenchent également cette vérification (voir\n"
+"https://github.com/EasyRPG/Player/issues/2997).\n"
+"<easyrpg:new_page>\n"
+"Sans complètement retirer cette vérification, nous\n"
+"nous voyons malheureusement dans l'incapacité de\n"
+"pouvoir faire quoique ce soit."
+
+#. ID 1, Page 1, Line 28, Pos (2,13)
 msgid "Thank you."
 msgstr "Merci de votre compréhension."
