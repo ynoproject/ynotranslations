@@ -42,6 +42,11 @@ msgctxt "actors.title"
 msgid "Visited"
 msgstr "Visités"
 
+#. ID 1
+msgctxt "skills.name"
+msgid "0001"
+msgstr ""
+
 #. ID 2
 msgctxt "skills.name"
 msgid "Pinch Cheek"
@@ -51,6 +56,21 @@ msgstr "Se pincer la joue"
 msgctxt "skills.description"
 msgid "Wake up from the dream world."
 msgstr "Réveille-toi depuis le monde des rêves."
+
+#. ID 3
+msgctxt "skills.name"
+msgid "0003"
+msgstr ""
+
+#. ID 4
+msgctxt "skills.name"
+msgid "0004"
+msgstr ""
+
+#. ID 5
+msgctxt "skills.name"
+msgid "0005"
+msgstr ""
 
 #. ID 6
 msgctxt "skills.name"
@@ -72,9 +92,534 @@ msgctxt "skills.description"
 msgid "Wear the last equipped costume. "
 msgstr "Porte le dernier costume équipé."
 
+#. ID 8
+msgctxt "skills.name"
+msgid "0008"
+msgstr ""
+
+#. ID 9
+msgctxt "skills.name"
+msgid "0009"
+msgstr ""
+
+#. ID 10
+msgctxt "skills.name"
+msgid "0010"
+msgstr ""
+
+#. ID 11
+msgctxt "skills.name"
+msgid "0011"
+msgstr ""
+
+#. ID 12
+msgctxt "skills.name"
+msgid "0012"
+msgstr ""
+
+#. ID 13
+msgctxt "skills.name"
+msgid "0013"
+msgstr ""
+
+#. ID 14
+msgctxt "skills.name"
+msgid "0014"
+msgstr ""
+
+#. ID 15
+msgctxt "skills.name"
+msgid "0015"
+msgstr ""
+
+#. ID 16
+msgctxt "skills.name"
+msgid "0016"
+msgstr ""
+
+#. ID 17
+msgctxt "skills.name"
+msgid "0017"
+msgstr ""
+
+#. ID 18
+msgctxt "skills.name"
+msgid "0018"
+msgstr ""
+
+#. ID 19
+msgctxt "skills.name"
+msgid "0019"
+msgstr ""
+
+#. ID 20
+msgctxt "skills.name"
+msgid "0020"
+msgstr ""
+
+#. ID 21
+msgctxt "skills.name"
+msgid "0021"
+msgstr ""
+
+#. ID 22
+msgctxt "skills.name"
+msgid "0022"
+msgstr ""
+
+#. ID 23
+msgctxt "skills.name"
+msgid "0023"
+msgstr ""
+
+#. ID 24
+msgctxt "skills.name"
+msgid "0024"
+msgstr ""
+
+#. ID 25
+msgctxt "skills.name"
+msgid "0025"
+msgstr ""
+
+#. ID 26
+msgctxt "skills.name"
+msgid "0026"
+msgstr ""
+
+#. ID 27
+msgctxt "skills.name"
+msgid "0027"
+msgstr ""
+
+#. ID 28
+msgctxt "skills.name"
+msgid "0028"
+msgstr ""
+
+#. ID 29
+msgctxt "skills.name"
+msgid "0029"
+msgstr ""
+
+#. ID 30
+msgctxt "skills.name"
+msgid "0030"
+msgstr ""
+
+#. ID 31
+msgctxt "skills.name"
+msgid "0031"
+msgstr ""
+
+#. ID 32
+msgctxt "skills.name"
+msgid "0032"
+msgstr ""
+
+#. ID 33
+msgctxt "skills.name"
+msgid "0033"
+msgstr ""
+
+#. ID 34
+msgctxt "skills.name"
+msgid "0034"
+msgstr ""
+
+#. ID 35
+msgctxt "skills.name"
+msgid "0035"
+msgstr ""
+
+#. ID 36
+msgctxt "skills.name"
+msgid "0036"
+msgstr ""
+
+#. ID 37
+msgctxt "skills.name"
+msgid "0037"
+msgstr ""
+
+#. ID 38
+msgctxt "skills.name"
+msgid "0038"
+msgstr ""
+
+#. ID 39
+msgctxt "skills.name"
+msgid "0039"
+msgstr ""
+
+#. ID 40
+msgctxt "skills.name"
+msgid "0040"
+msgstr ""
+
+#. ID 41
+msgctxt "skills.name"
+msgid "0041"
+msgstr ""
+
+#. ID 42
+msgctxt "skills.name"
+msgid "0042"
+msgstr ""
+
+#. ID 43
+msgctxt "skills.name"
+msgid "0043"
+msgstr ""
+
+#. ID 44
+msgctxt "skills.name"
+msgid "0044"
+msgstr ""
+
+#. ID 45
+msgctxt "skills.name"
+msgid "0045"
+msgstr ""
+
+#. ID 46
+msgctxt "skills.name"
+msgid "0046"
+msgstr ""
+
+#. ID 47
+msgctxt "skills.name"
+msgid "0047"
+msgstr ""
+
+#. ID 48
+msgctxt "skills.name"
+msgid "0048"
+msgstr ""
+
+#. ID 49
+msgctxt "skills.name"
+msgid "0049"
+msgstr ""
+
+#. ID 50
+msgctxt "skills.name"
+msgid "0050"
+msgstr ""
+
+#. ID 51
+msgctxt "skills.name"
+msgid "0051"
+msgstr ""
+
+#. ID 52
+msgctxt "skills.name"
+msgid "0052"
+msgstr ""
+
+#. ID 53
+msgctxt "skills.name"
+msgid "0053"
+msgstr ""
+
+#. ID 54
+msgctxt "skills.name"
+msgid "0054"
+msgstr ""
+
+#. ID 55
+msgctxt "skills.name"
+msgid "0055"
+msgstr ""
+
+#. ID 56
+msgctxt "skills.name"
+msgid "0056"
+msgstr ""
+
+#. ID 57
+msgctxt "skills.name"
+msgid "0057"
+msgstr ""
+
+#. ID 58
+msgctxt "skills.name"
+msgid "0058"
+msgstr ""
+
+#. ID 59
+msgctxt "skills.name"
+msgid "0059"
+msgstr ""
+
+#. ID 60
+msgctxt "skills.name"
+msgid "0060"
+msgstr ""
+
+#. ID 61
+msgctxt "skills.name"
+msgid "0061"
+msgstr ""
+
+#. ID 62
+msgctxt "skills.name"
+msgid "0062"
+msgstr ""
+
+#. ID 63
+msgctxt "skills.name"
+msgid "0063"
+msgstr ""
+
+#. ID 64
+msgctxt "skills.name"
+msgid "0064"
+msgstr ""
+
+#. ID 65
+msgctxt "skills.name"
+msgid "0065"
+msgstr ""
+
+#. ID 66
+msgctxt "skills.name"
+msgid "0066"
+msgstr ""
+
+#. ID 67
+msgctxt "skills.name"
+msgid "0067"
+msgstr ""
+
+#. ID 68
+msgctxt "skills.name"
+msgid "0068"
+msgstr ""
+
+#. ID 69
+msgctxt "skills.name"
+msgid "0069"
+msgstr ""
+
+#. ID 70
+msgctxt "skills.name"
+msgid "0070"
+msgstr ""
+
+#. ID 71
+msgctxt "skills.name"
+msgid "0071"
+msgstr ""
+
+#. ID 72
+msgctxt "skills.name"
+msgid "0072"
+msgstr ""
+
+#. ID 73
+msgctxt "skills.name"
+msgid "0073"
+msgstr ""
+
+#. ID 74
+msgctxt "skills.name"
+msgid "0074"
+msgstr ""
+
+#. ID 75
+msgctxt "skills.name"
+msgid "0075"
+msgstr ""
+
+#. ID 76
+msgctxt "skills.name"
+msgid "0076"
+msgstr ""
+
+#. ID 77
+msgctxt "skills.name"
+msgid "0077"
+msgstr ""
+
+#. ID 78
+msgctxt "skills.name"
+msgid "0078"
+msgstr ""
+
+#. ID 79
+msgctxt "skills.name"
+msgid "0079"
+msgstr ""
+
+#. ID 80
+msgctxt "skills.name"
+msgid "0080"
+msgstr ""
+
+#. ID 81
+msgctxt "skills.name"
+msgid "0081"
+msgstr ""
+
+#. ID 82
+msgctxt "skills.name"
+msgid "0082"
+msgstr ""
+
+#. ID 83
+msgctxt "skills.name"
+msgid "0083"
+msgstr ""
+
+#. ID 84
+msgctxt "skills.name"
+msgid "0084"
+msgstr ""
+
+#. ID 85
+msgctxt "skills.name"
+msgid "0085"
+msgstr ""
+
+#. ID 86
+msgctxt "skills.name"
+msgid "0086"
+msgstr ""
+
+#. ID 87
+msgctxt "skills.name"
+msgid "0087"
+msgstr ""
+
+#. ID 88
+msgctxt "skills.name"
+msgid "0088"
+msgstr ""
+
+#. ID 89
+msgctxt "skills.name"
+msgid "0089"
+msgstr ""
+
+#. ID 90
+msgctxt "skills.name"
+msgid "0090"
+msgstr ""
+
+#. ID 91
+msgctxt "skills.name"
+msgid "0091"
+msgstr ""
+
+#. ID 92
+msgctxt "skills.name"
+msgid "0092"
+msgstr ""
+
+#. ID 93
+msgctxt "skills.name"
+msgid "0093"
+msgstr ""
+
+#. ID 94
+msgctxt "skills.name"
+msgid "0094"
+msgstr ""
+
+#. ID 95
+msgctxt "skills.name"
+msgid "0095"
+msgstr ""
+
+#. ID 96
+msgctxt "skills.name"
+msgid "0096"
+msgstr ""
+
+#. ID 97
+msgctxt "skills.name"
+msgid "0097"
+msgstr ""
+
+#. ID 98
+msgctxt "skills.name"
+msgid "0098"
+msgstr ""
+
+#. ID 99
+msgctxt "skills.name"
+msgid "0099"
+msgstr ""
+
+#. ID 100
+msgctxt "skills.name"
+msgid "0100"
+msgstr ""
+
+#. ID 110
+msgctxt "skills.name"
+msgid "0110"
+msgstr ""
+
+#. ID 113
+msgctxt "skills.name"
+msgid "0113"
+msgstr ""
+
+#. ID 116
+msgctxt "skills.name"
+msgid "0116"
+msgstr ""
+
+#. ID 120
+msgctxt "skills.name"
+msgid "0120"
+msgstr ""
+
+#. ID 130
+msgctxt "skills.name"
+msgid "0130"
+msgstr ""
+
+#. ID 140
+msgctxt "skills.name"
+msgid "0140"
+msgstr ""
+
 #. ID 141
 msgctxt "skills.name"
 msgid "0141"
+msgstr ""
+
+#. ID 145
+msgctxt "skills.name"
+msgid "0145"
+msgstr ""
+
+#. ID 148
+msgctxt "skills.name"
+msgid "0148"
+msgstr ""
+
+#. ID 150
+msgctxt "skills.name"
+msgid "0150"
+msgstr ""
+
+#. ID 160
+msgctxt "skills.name"
+msgid "0160"
+msgstr ""
+
+#. ID 168
+msgctxt "skills.name"
+msgid "0168"
+msgstr ""
+
+#. ID 170
+msgctxt "skills.name"
+msgid "0170"
 msgstr ""
 
 #. ID 177
@@ -82,9 +627,64 @@ msgctxt "skills.name"
 msgid "0177"
 msgstr ""
 
+#. ID 180
+msgctxt "skills.name"
+msgid "0180"
+msgstr ""
+
+#. ID 190
+msgctxt "skills.name"
+msgid "0190"
+msgstr ""
+
 #. ID 196
 msgctxt "skills.name"
 msgid "0196"
+msgstr ""
+
+#. ID 199
+msgctxt "skills.name"
+msgid "0199"
+msgstr ""
+
+#. ID 200
+msgctxt "skills.name"
+msgid "0200"
+msgstr ""
+
+#. ID 210
+msgctxt "skills.name"
+msgid "0210"
+msgstr ""
+
+#. ID 220
+msgctxt "skills.name"
+msgid "0220"
+msgstr ""
+
+#. ID 230
+msgctxt "skills.name"
+msgid "0230"
+msgstr ""
+
+#. ID 240
+msgctxt "skills.name"
+msgid "0240"
+msgstr ""
+
+#. ID 250
+msgctxt "skills.name"
+msgid "0250"
+msgstr ""
+
+#. ID 260
+msgctxt "skills.name"
+msgid "0260"
+msgstr ""
+
+#. ID 270
+msgctxt "skills.name"
+msgid "0270"
 msgstr ""
 
 #. ID 279
@@ -92,9 +692,69 @@ msgctxt "skills.name"
 msgid "0279"
 msgstr ""
 
+#. ID 280
+msgctxt "skills.name"
+msgid "0280"
+msgstr ""
+
+#. ID 289
+msgctxt "skills.name"
+msgid "0289"
+msgstr ""
+
+#. ID 290
+msgctxt "skills.name"
+msgid "0290"
+msgstr ""
+
 #. ID 292
 msgctxt "skills.name"
 msgid "0292"
+msgstr ""
+
+#. ID 300
+msgctxt "skills.name"
+msgid "0300"
+msgstr ""
+
+#. ID 310
+msgctxt "skills.name"
+msgid "0310"
+msgstr ""
+
+#. ID 314
+msgctxt "skills.name"
+msgid "0314"
+msgstr ""
+
+#. ID 320
+msgctxt "skills.name"
+msgid "0320"
+msgstr ""
+
+#. ID 330
+msgctxt "skills.name"
+msgid "0330"
+msgstr ""
+
+#. ID 340
+msgctxt "skills.name"
+msgid "0340"
+msgstr ""
+
+#. ID 350
+msgctxt "skills.name"
+msgid "0350"
+msgstr ""
+
+#. ID 360
+msgctxt "skills.name"
+msgid "0360"
+msgstr ""
+
+#. ID 370
+msgctxt "skills.name"
+msgid "0370"
 msgstr ""
 
 #. ID 375
@@ -102,9 +762,39 @@ msgctxt "skills.name"
 msgid "0375"
 msgstr ""
 
+#. ID 380
+msgctxt "skills.name"
+msgid "0380"
+msgstr ""
+
+#. ID 390
+msgctxt "skills.name"
+msgid "0390"
+msgstr ""
+
+#. ID 391
+msgctxt "skills.name"
+msgid "0391"
+msgstr ""
+
 #. ID 396
 msgctxt "skills.name"
 msgid "0396"
+msgstr ""
+
+#. ID 400
+msgctxt "skills.name"
+msgid "0400"
+msgstr ""
+
+#. ID 410
+msgctxt "skills.name"
+msgid "0410"
+msgstr ""
+
+#. ID 413
+msgctxt "skills.name"
+msgid "0413"
 msgstr ""
 
 #. ID 414
@@ -112,9 +802,29 @@ msgctxt "skills.name"
 msgid "0414"
 msgstr ""
 
+#. ID 417
+msgctxt "skills.name"
+msgid "0417"
+msgstr ""
+
+#. ID 420
+msgctxt "skills.name"
+msgid "0420"
+msgstr ""
+
+#. ID 430
+msgctxt "skills.name"
+msgid "0430"
+msgstr ""
+
 #. ID 437
 msgctxt "skills.name"
 msgid "0437"
+msgstr ""
+
+#. ID 440
+msgctxt "skills.name"
+msgid "0440"
 msgstr ""
 
 #. ID 443
@@ -122,9 +832,49 @@ msgctxt "skills.name"
 msgid "0443"
 msgstr ""
 
+#. ID 444
+msgctxt "skills.name"
+msgid "0444"
+msgstr ""
+
 #. ID 445
 msgctxt "skills.name"
 msgid "0445"
+msgstr ""
+
+#. ID 450
+msgctxt "skills.name"
+msgid "0450"
+msgstr ""
+
+#. ID 460
+msgctxt "skills.name"
+msgid "0460"
+msgstr ""
+
+#. ID 470
+msgctxt "skills.name"
+msgid "0470"
+msgstr ""
+
+#. ID 480
+msgctxt "skills.name"
+msgid "0480"
+msgstr ""
+
+#. ID 490
+msgctxt "skills.name"
+msgid "0490"
+msgstr ""
+
+#. ID 500
+msgctxt "skills.name"
+msgid "0500"
+msgstr ""
+
+#. ID 510
+msgctxt "skills.name"
+msgid "0510"
 msgstr ""
 
 #. ID 518
@@ -132,9 +882,34 @@ msgctxt "skills.name"
 msgid "0518"
 msgstr ""
 
+#. ID 520
+msgctxt "skills.name"
+msgid "0520"
+msgstr ""
+
+#. ID 530
+msgctxt "skills.name"
+msgid "0530"
+msgstr ""
+
 #. ID 533
 msgctxt "skills.name"
 msgid "0533"
+msgstr ""
+
+#. ID 540
+msgctxt "skills.name"
+msgid "0540"
+msgstr ""
+
+#. ID 542
+msgctxt "skills.name"
+msgid "0542"
+msgstr ""
+
+#. ID 550
+msgctxt "skills.name"
+msgid "0550"
 msgstr ""
 
 #. ID 552
@@ -142,9 +917,134 @@ msgctxt "skills.name"
 msgid "0552"
 msgstr ""
 
+#. ID 560
+msgctxt "skills.name"
+msgid "0560"
+msgstr ""
+
 #. ID 562
 msgctxt "skills.name"
 msgid "0562"
+msgstr ""
+
+#. ID 570
+msgctxt "skills.name"
+msgid "0570"
+msgstr ""
+
+#. ID 580
+msgctxt "skills.name"
+msgid "0580"
+msgstr ""
+
+#. ID 590
+msgctxt "skills.name"
+msgid "0590"
+msgstr ""
+
+#. ID 600
+msgctxt "skills.name"
+msgid "0600"
+msgstr ""
+
+#. ID 610
+msgctxt "skills.name"
+msgid "0610"
+msgstr ""
+
+#. ID 620
+msgctxt "skills.name"
+msgid "0620"
+msgstr ""
+
+#. ID 630
+msgctxt "skills.name"
+msgid "0630"
+msgstr ""
+
+#. ID 640
+msgctxt "skills.name"
+msgid "0640"
+msgstr ""
+
+#. ID 650
+msgctxt "skills.name"
+msgid "0650"
+msgstr ""
+
+#. ID 660
+msgctxt "skills.name"
+msgid "0660"
+msgstr ""
+
+#. ID 670
+msgctxt "skills.name"
+msgid "0670"
+msgstr ""
+
+#. ID 680
+msgctxt "skills.name"
+msgid "0680"
+msgstr ""
+
+#. ID 690
+msgctxt "skills.name"
+msgid "0690"
+msgstr ""
+
+#. ID 700
+msgctxt "skills.name"
+msgid "0700"
+msgstr ""
+
+#. ID 710
+msgctxt "skills.name"
+msgid "0710"
+msgstr ""
+
+#. ID 720
+msgctxt "skills.name"
+msgid "0720"
+msgstr ""
+
+#. ID 730
+msgctxt "skills.name"
+msgid "0730"
+msgstr ""
+
+#. ID 740
+msgctxt "skills.name"
+msgid "0740"
+msgstr ""
+
+#. ID 750
+msgctxt "skills.name"
+msgid "0750"
+msgstr ""
+
+#. ID 760
+msgctxt "skills.name"
+msgid "0760"
+msgstr ""
+
+#. ID 770
+msgctxt "skills.name"
+msgid "0770"
+msgstr ""
+
+#. ID 780
+msgctxt "skills.name"
+msgid "0780"
+msgstr ""
+
+#. ID 790
+msgctxt "skills.name"
+msgid "0790"
+msgstr ""
+
+#. ID 800
+msgctxt "skills.name"
+msgid "0800"
 msgstr ""
 
 #. ID 1
@@ -414,14 +1314,20 @@ msgid "Memories of painting."
 msgstr "Souvenirs de la peinture."
 
 #. ID 35
-msgctxt "items.name"
-msgid "KuboItem18Dream"
-msgstr "KuboObjet18Rêve"
-
 #. ID 36
 msgctxt "items.name"
-msgid "KuboItem18Real"
-msgstr "KuboObjet18Réel"
+msgid "Raincoat"
+msgstr "Imperméable"
+
+#. ID 35
+msgctxt "items.description"
+msgid "Don a yellow raincoat."
+msgstr "Porte un imperméable jaune."
+
+#. ID 36
+msgctxt "items.description"
+msgid "Memories of the rainfall."
+msgstr "Souvenirs de la pluie."
 
 #. ID 37
 msgctxt "items.name"
