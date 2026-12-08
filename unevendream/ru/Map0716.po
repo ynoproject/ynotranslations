@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans\n"
+"X-Generator: Poedit 3.10\n"
+
+#. ID 14, Page 1, Line 5, Pos (9,12)
+msgid "Team Uneven:"
+msgstr "Команда Uneven:"
+
+#. ID 14, Page 1, Line 6, Pos (9,12)
+msgid "Administrators:"
+msgstr "Администрация:"
+
+#. ID 14, Page 1, Line 7, Pos (9,12)
+msgid "River"
+msgstr ""
+
+#. ID 14, Page 1, Line 8, Pos (9,12)
+msgid "Nexus0.10"
+msgstr ""
+
+#. ID 14, Page 1, Line 9, Pos (9,12)
+msgid "Members and contributors:"
+msgstr "Участники и те, кто помогли:"
+
+#. ID 14, Page 1, Line 10, Pos (9,12)
+msgid "Olm/jovana"
+msgstr ""
+
+#. ID 14, Page 1, Line 11, Pos (9,12)
+msgid "Sakura"
+msgstr ""
+
+#. ID 14, Page 1, Line 12, Pos (9,12)
+msgid "Nulsdodage"
+msgstr ""
+
+#. ID 14, Page 1, Line 13, Pos (9,12)
+msgid "Question Mark/Q.Mark"
+msgstr ""
+
+#. ID 14, Page 1, Line 14, Pos (9,12)
+msgid "John Ruiz"
+msgstr ""
+
+#. ID 14, Page 1, Line 15, Pos (9,12)
+msgid "OutlanderS3S/Ipomoea"
+msgstr ""
+
+#. ID 14, Page 1, Line 16, Pos (9,12)
+msgid "Milica"
+msgstr ""
+
+#. ID 14, Page 1, Line 17, Pos (9,12)
+msgid "Rindre"
+msgstr ""
+
+#. ID 14, Page 1, Line 18, Pos (9,12)
+msgid "Jojogape"
+msgstr ""
+
+#. ID 14, Page 1, Line 19, Pos (9,12)
+msgid "Rurima"
+msgstr ""
+
+#. ID 14, Page 1, Line 20, Pos (9,12)
+msgid "EBroxas72/Gaby Mitchell"
+msgstr ""
+
+#. ID 14, Page 1, Line 21, Pos (9,12)
+msgid "Sniperbob"
+msgstr ""
+
+#. ID 14, Page 1, Line 22, Pos (9,12)
+msgid "gummy"
+msgstr ""
+
+#. ID 14, Page 1, Line 23, Pos (9,12)
+msgid "Hashtag_Underscore"
+msgstr ""
+
+#. ID 14, Page 1, Line 24, Pos (9,12)
+msgid "Stylzm"
+msgstr ""
+
+#. ID 14, Page 1, Line 25, Pos (9,12)
+msgid "Laeaurra Flamehawk"
+msgstr ""
+
+#. ID 14, Page 1, Line 26, Pos (9,12)
+msgid "maple/lumiscosity"
+msgstr ""
+
+#. ID 14, Page 1, Line 27, Pos (9,12)
+msgid "Forest"
+msgstr ""
+
+#. ID 14, Page 1, Line 28, Pos (9,12)
+msgid "shirleycrow"
+msgstr ""
+
+#. ID 14, Page 1, Line 29, Pos (9,12)
+msgid "ZLD1"
+msgstr ""
+
+#. ID 14, Page 1, Line 30, Pos (9,12)
+msgid "Lattex"
+msgstr ""
+
+#. ID 14, Page 1, Line 31, Pos (9,12)
+msgid "Former members and contributors:"
+msgstr "Бывшие участники и помощники:"
+
+#. ID 14, Page 1, Line 32, Pos (9,12)
+msgid "FD/patbytes"
+msgstr ""
+
+#. ID 14, Page 1, Line 33, Pos (9,12)
+msgid "001247"
+msgstr ""
+
+#. ID 14, Page 1, Line 34, Pos (9,12)
+msgid ""
+"These credits will be updated whenever\n"
+"a new member of the team is added."
+msgstr ""
+"Эти титры будут обновлены, когда в команде\n"
+"появится кто-либо новый."
+
+#. ID 14, Page 1, Line 36, Pos (9,12)
+msgid ""
+"(See devlist.txt in the [Documents] folder \n"
+"for contact info for these creators,\n"
+"and see usage.txt for the sources for some of the\n"
+"sound effects/tracks/images)"
+msgstr ""
+"(Проверьте devlist.txt в папке [Documents], \n"
+"чтобы узнать, как связаться с разработчиками,\n"
+"а так-же проверьте usage.txt, чтобы узнать об \n"
+"источниках некоторых звуков/музыки/картинок)"
+
+#. ID 14, Page 1, Line 40, Pos (9,12)
+msgid "Thanks for playing!"
+msgstr "Спасибо за игру!"

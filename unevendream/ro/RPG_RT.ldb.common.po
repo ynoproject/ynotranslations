@@ -50,7 +50,7 @@ msgstr "                     *Văzător*"
 
 #. ID 9, Line 50
 msgid "                     *Hoodie*"
-msgstr ""
+msgstr "                    \\_*Hanorac*"
 
 #. ID 9, Line 54
 msgid "                      *Plug*"
@@ -76,59 +76,63 @@ msgstr ""
 msgid "                   *Color Split*"
 msgstr ""
 
-#. ID 9, Line 80
+#. ID 9, Line 78
+msgid "                      *Raincoat*"
+msgstr ""
+
+#. ID 9, Line 84
 msgid "                      *Star*"
 msgstr "                      *Stea*"
 
-#. ID 9, Line 84
+#. ID 9, Line 88
 msgid "                    *Music Box*"
 msgstr "                *Cutiuță Muzicală*"
 
-#. ID 9, Line 88
+#. ID 9, Line 92
 msgid "                *Lily of the Valley*"
 msgstr "                  *Crin de Vale*"
 
-#. ID 9, Line 92
+#. ID 9, Line 96
 msgid "                      *Cape*"
 msgstr "                    *Pelerină*"
 
-#. ID 9, Line 96
+#. ID 9, Line 100
 msgid "                    *UV Light*"
 msgstr "                    *Lumină UV*"
 
-#. ID 9, Line 100
+#. ID 9, Line 104
 msgid "                    *Sunflower*"
 msgstr "                *Floarea-Soarelui*"
 
-#. ID 9, Line 104
+#. ID 9, Line 108
 msgid "                    *Nightcap*"
 msgstr "                  *Șapcă de Somn*"
 
-#. ID 9, Line 108
+#. ID 9, Line 112
 msgid "                    *Butterfly*"
 msgstr "                     *Fluture*"
 
-#. ID 9, Line 112
+#. ID 9, Line 116
 msgid "                    *Mermaid*"
 msgstr "                     *Sirenă*"
 
-#. ID 9, Line 116
+#. ID 9, Line 120
 msgid "                    *Sidetail*"
 msgstr "                    *Sidetail*"
 
-#. ID 9, Line 120
+#. ID 9, Line 124
 msgid "                     *Origami*"
 msgstr "                     *Origami*"
 
-#. ID 9, Line 124
+#. ID 9, Line 128
 msgid "                      *Cyber*"
 msgstr "                      *Cyber*"
 
-#. ID 9, Line 128
+#. ID 9, Line 132
 msgid "                      *Snail*"
 msgstr ""
 
-#. ID 9, Line 132
+#. ID 9, Line 136
 msgid "                   *Sandcastle*"
 msgstr "                 *Castel de Nisip*"
 
@@ -240,6 +244,10 @@ msgstr ""
 "\\>Deblochează poz. ecranului\n"
 "\\>Ecran Titlu"
 
+#. ID 19, Line 121
+msgid "Quick effect check thing 1"
+msgstr ""
+
 #. ID 77, Line 219
 #. Contains choice at line 2 (2 options)
 msgid "Switch characters?"
@@ -251,11 +259,11 @@ msgstr "Schimbi personajeul?"
 #. Choice (2 options, embedded in a message)
 #. ID 108, Line 465
 #. Choice (2 options, embedded in a message)
-#. ID 110, Line 511
+#. ID 110, Line 541
 #. Choice (2 options, embedded in a message)
-#. ID 110, Line 531
+#. ID 110, Line 561
 #. Choice (2 options, embedded in a message)
-#. ID 110, Line 552
+#. ID 110, Line 582
 #. Choice (2 options, embedded in a message)
 #. ID 115, Line 1143
 #. Choice (2 options, embedded in a message)
@@ -540,26 +548,26 @@ msgstr ""
 msgid "Return to main menu?"
 msgstr "Te întorci la meniu?"
 
-#. ID 110, Line 296
+#. ID 110, Line 303
 #. Choice (2 options)
 msgid ""
 "Silent wallpaper notification\n"
 "Back"
 msgstr ""
 
-#. ID 110, Line 299
+#. ID 110, Line 306
 msgid "New wallpaper notifications are now REGULAR."
 msgstr "Notificările noi sunt acum REGULARE."
 
-#. ID 110, Line 304
+#. ID 110, Line 311
 msgid "New wallpaper notifications are now SILENT."
 msgstr ""
 
-#. ID 110, Line 509
+#. ID 110, Line 539
 #. Contains choice at line 3 (2 options)
-#. ID 110, Line 529
+#. ID 110, Line 559
 #. Contains choice at line 3 (2 options)
-#. ID 110, Line 550
+#. ID 110, Line 580
 #. Contains choice at line 3 (2 options)
 msgid ""
 "Previewing...\n"
@@ -585,6 +593,18 @@ msgid ""
 msgstr ""
 "Acceptă\n"
 "Anulare"
+
+#. ID 112, Line 13
+#. Contains choice at line 2 (2 options)
+msgid "Select menu sounds"
+msgstr ""
+
+#. ID 112, Line 14
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Default\n"
+"Angel"
+msgstr ""
 
 #. ID 113, Line 15
 msgid "                   Menu Type : 0"
@@ -617,6 +637,10 @@ msgstr "                  Tip Meniu: 9"
 #. ID 113, Line 92
 msgid "                   Menu Type : 10"
 msgstr "                 \\_Tip Meniu: 10"
+
+#. ID 113, Line 103
+msgid "                   Menu Type : 11"
+msgstr "                 \\_Tip Meniu: 11"
 
 #. ID 115, Line 26
 #. Condition (Actor Name = BOGUS)
@@ -652,26 +676,26 @@ msgstr "Setezi melodia curentă ca BGM-ul PC-ului?"
 #. ID 116, Line 3
 msgid ""
 "fd-title\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-title\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 8
 msgid ""
 "fd-safe\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-safe\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 14
 msgid ""
 "fd-save\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-save\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 19
 msgid ""
@@ -708,26 +732,26 @@ msgstr ""
 #. ID 116, Line 41
 msgid ""
 "fd-crystale\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-crystale\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 46
 msgid ""
 "fd-karasfield\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-karasfield\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 51
 msgid ""
 "fd-sleep\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-sleep\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 56
 msgid ""
@@ -807,10 +831,10 @@ msgstr ""
 #. ID 116, Line 115
 msgid ""
 "fd-broken1\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-broken1\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 120
 msgid ""
@@ -863,18 +887,18 @@ msgstr ""
 #. ID 116, Line 153
 msgid ""
 "fd-296-04\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-296-04\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 158
 msgid ""
 "fd-296-02\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-296-02\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 163
 msgid ""
@@ -904,18 +928,18 @@ msgstr ""
 #. ID 116, Line 187
 msgid ""
 "FD-neonpark\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "FD-neonpark\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 192
 msgid ""
 "FD-neonpark2\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "FD-neonpark2\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 199
 msgid ""
@@ -952,26 +976,26 @@ msgstr ""
 #. ID 116, Line 219
 msgid ""
 "FD-errorsine\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "FD-errorsine\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 225
 msgid ""
 "fd-sepiaL\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-sepiaL\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 230
 msgid ""
 "fd-sepia\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-sepia\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 237
 msgid ""
@@ -1096,18 +1120,18 @@ msgstr ""
 #. ID 116, Line 315
 msgid ""
 "001247xFD-00\n"
-"by 001247 and FD"
+"by 001247 and patbytes"
 msgstr ""
 "001247xFD-00\n"
-"de 001247 & FD"
+"de 001247 & patbytes"
 
 #. ID 116, Line 320
 msgid ""
 "fd-0112\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-0112\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 325
 msgid ""
@@ -1136,10 +1160,10 @@ msgstr ""
 #. ID 116, Line 340
 msgid ""
 "fd-10002\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-10002\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 345
 msgid ""
@@ -1376,10 +1400,10 @@ msgstr ""
 #. ID 116, Line 495
 msgid ""
 "EBroxas-Nexus-13remix\n"
-"by EBroxas72"
+"by Nexus, remix by EBroxas72"
 msgstr ""
 "EBroxas-Nexus-13remix\n"
-"de EBroxas72"
+"de Nexus, remix de EBroxas72"
 
 #. ID 116, Line 500
 msgid ""
@@ -1408,10 +1432,10 @@ msgstr ""
 #. ID 116, Line 515
 msgid ""
 "fd-zaku\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-zaku\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 520
 msgid ""
@@ -1448,10 +1472,10 @@ msgstr ""
 #. ID 116, Line 540
 msgid ""
 "fd-296_05\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-296_05\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 545
 msgid ""
@@ -1488,10 +1512,10 @@ msgstr ""
 #. ID 116, Line 565
 msgid ""
 "fd-tone3\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-tone3\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 570
 msgid ""
@@ -1624,10 +1648,10 @@ msgstr ""
 #. ID 116, Line 656
 msgid ""
 "fd-0044\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-0044\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 661
 msgid ""
@@ -1688,18 +1712,18 @@ msgstr ""
 #. ID 116, Line 696
 msgid ""
 "fd-noisewhite\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-noisewhite\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 701
 msgid ""
 "fd-midi9\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-midi9\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 706
 msgid ""
@@ -1898,10 +1922,10 @@ msgstr ""
 #. ID 116, Line 848
 msgid ""
 "fd-0831c\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-0831c\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 853
 msgid ""
@@ -1914,10 +1938,10 @@ msgstr ""
 #. ID 116, Line 858
 msgid ""
 "fd-1216b\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-1216b\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 863
 msgid ""
@@ -2018,10 +2042,10 @@ msgstr ""
 #. ID 116, Line 923
 msgid ""
 "fd-220121\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-220121\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 928
 msgid ""
@@ -2034,18 +2058,18 @@ msgstr ""
 #. ID 116, Line 933
 msgid ""
 "FD-cyber\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "FD-cyber\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 938
 msgid ""
 "fd-banger1\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-banger1\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 943
 msgid ""
@@ -2146,10 +2170,10 @@ msgstr ""
 #. ID 116, Line 1003
 msgid ""
 "fd-noisebrown\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-noisebrown\n"
-"de FD"
+"de patbytes"
 
 #. ID 116, Line 1008
 msgid ""
@@ -2168,6 +2192,7 @@ msgstr ""
 "de gummy"
 
 #. ID 116, Line 1019
+#. ID 116, Line 1034
 msgid ""
 "gummy-freaking epic rave2\n"
 "by gummy"
@@ -2176,63 +2201,64 @@ msgstr ""
 "de gummy"
 
 #. ID 116, Line 1024
+#. ID 116, Line 1029
 msgid ""
 "gummy-freaking epic rave lowpass2\n"
 "by gummy"
 msgstr ""
 "gummy-freaking epic rave lowpass2\n"
-"de gummy"
-
-#. ID 116, Line 1031
-msgid ""
-"gummy-hexagon_land2\n"
-"by gummy"
-msgstr ""
-"gummy-hexagon_land2\n"
-"de gummy"
-
-#. ID 116, Line 1036
-msgid ""
-"gummy-smiling ocean\n"
-"by gummy"
-msgstr ""
-"gummy-smiling ocean\n"
 "de gummy"
 
 #. ID 116, Line 1041
 msgid ""
+"gummy-hexagon_land2\n"
+"by gummy"
+msgstr ""
+"gummy-hexagon_land2\n"
+"de gummy"
+
+#. ID 116, Line 1046
+msgid ""
+"gummy-smiling ocean\n"
+"by gummy"
+msgstr ""
+"gummy-smiling ocean\n"
+"de gummy"
+
+#. ID 116, Line 1051
+msgid ""
 "gummy-ominous factory2\n"
 "by gummy"
 msgstr ""
 "gummy-ominous factory2\n"
 "de gummy"
 
-#. ID 116, Line 1046
+#. ID 116, Line 1056
 msgid ""
 "fd-296_01\n"
-"by FD"
+"by patbytes"
 msgstr ""
 "fd-296_01\n"
-"de FD"
+"de patbytes"
 
-#. ID 116, Line 1052
-msgid ""
-"Ebroxas-color-Void\n"
-"by EBroxas72"
-msgstr ""
-"Ebroxas-color-Void\n"
-"de EBroxas72"
-
-#. ID 116, Line 1057
 #. ID 116, Line 1062
 msgid ""
+"Ebroxas-color-Void\n"
+"by EBroxas72"
+msgstr ""
+"Ebroxas-color-Void\n"
+"de EBroxas72"
+
+#. ID 116, Line 1067
+#. ID 116, Line 1072
+msgid ""
 "EBroxas72-Grinds\n"
 "by EBroxas72"
 msgstr ""
 "EBroxas72-Grinds\n"
 "de EBroxas72"
 
-#. ID 116, Line 1069
+#. ID 116, Line 1079
 msgid ""
 "nexus-fairy_LHZ\n"
 "by Nexus"
@@ -2240,87 +2266,87 @@ msgstr ""
 "nexus-fairy_LHZ\n"
 "de Nexus"
 
-#. ID 116, Line 1074
-msgid ""
-"Ebroxas-crater\n"
-"by EBroxas72"
-msgstr ""
-"Ebroxas-crater\n"
-"de EBroxas72"
-
-#. ID 116, Line 1079
-msgid ""
-"EBroxas-water-Palace\n"
-"by EBroxas72"
-msgstr ""
-"EBroxas-water-Palace\n"
-"de EBroxas72"
-
 #. ID 116, Line 1084
 msgid ""
-"ForestDecoHighrise\n"
-"by Killbot"
+"Ebroxas-crater\n"
+"by EBroxas72"
 msgstr ""
-"ForestDecoHighrise\n"
-"de Killbot"
+"Ebroxas-crater\n"
+"de EBroxas72"
 
 #. ID 116, Line 1089
 msgid ""
-"ForestDecoParking\n"
-"by Killbot"
+"EBroxas-water-Palace\n"
+"by EBroxas72"
 msgstr ""
-"ForestDecoParking\n"
-"de Killbot"
+"EBroxas-water-Palace\n"
+"de EBroxas72"
 
 #. ID 116, Line 1094
 msgid ""
-"ForestDecoMetro\n"
+"ForestDecoHighrise\n"
 "by Killbot"
 msgstr ""
-"ForestDecoMetro\n"
+"ForestDecoHighrise\n"
 "de Killbot"
 
 #. ID 116, Line 1099
 msgid ""
+"ForestDecoParking\n"
+"by Killbot"
+msgstr ""
+"ForestDecoParking\n"
+"de Killbot"
+
+#. ID 116, Line 1104
+msgid ""
+"ForestDecoMetro\n"
+"by Killbot"
+msgstr ""
+"ForestDecoMetro\n"
+"de Killbot"
+
+#. ID 116, Line 1109
+msgid ""
 "ForestDecoHallway\n"
 "by Killbot"
 msgstr ""
 "ForestDecoHallway\n"
 "de Killbot"
 
-#. ID 116, Line 1104
-msgid ""
-"lapis mus_moonside\n"
-"by River"
-msgstr ""
-"lapis mus_moonside\n"
-"de River"
-
-#. ID 116, Line 1109
-msgid ""
-"lapis mus_symmetry\n"
-"by River"
-msgstr ""
-"lapis mus_symmetry\n"
-"de River"
-
 #. ID 116, Line 1114
 msgid ""
-"fd-midi3\n"
-"by FD"
+"lapis mus_moonside\n"
+"by River"
 msgstr ""
-"fd-midi3\n"
-"de FD"
+"lapis mus_moonside\n"
+"de River"
 
 #. ID 116, Line 1119
 msgid ""
-"fd-airconditioner\n"
-"by FD"
+"lapis mus_symmetry\n"
+"by River"
 msgstr ""
-"fd-airconditioner\n"
-"de FD"
+"lapis mus_symmetry\n"
+"de River"
 
 #. ID 116, Line 1124
+msgid ""
+"fd-midi3\n"
+"by patbytes"
+msgstr ""
+"fd-midi3\n"
+"de patbytes"
+
+#. ID 116, Line 1129
+msgid ""
+"fd-airconditioner\n"
+"by patbytes"
+msgstr ""
+"fd-airconditioner\n"
+"de patbytes"
+
+#. ID 116, Line 1134
 msgid ""
 "Lattex-ambient3\n"
 "by Lattex"
@@ -2328,55 +2354,55 @@ msgstr ""
 "Lattex-ambient3\n"
 "de Lattex"
 
-#. ID 116, Line 1129
-msgid ""
-"lapis mus_snail\n"
-"by River"
-msgstr ""
-"lapis mus_snail\n"
-"de River"
-
-#. ID 116, Line 1134
-msgid ""
-"lapis mus_musicbox\n"
-"by River"
-msgstr ""
-"lapis mus_musicbox\n"
-"de River"
-
 #. ID 116, Line 1139
 msgid ""
-"ZLD-Stars\n"
-"by ZLD"
+"lapis mus_snail\n"
+"by River"
 msgstr ""
-"ZLD-Stars\n"
-"de ZLD"
+"lapis mus_snail\n"
+"de River"
 
 #. ID 116, Line 1144
 msgid ""
-"ZLD-Mall-1\n"
-"by ZLD"
+"lapis mus_musicbox\n"
+"by River"
 msgstr ""
-"ZLD-Mall-1\n"
-"de ZLD"
+"lapis mus_musicbox\n"
+"de River"
 
 #. ID 116, Line 1149
 msgid ""
-"ZLD-ErrorScreen\n"
+"ZLD-Stars\n"
 "by ZLD"
 msgstr ""
-"ZLD-ErrorScreen\n"
+"ZLD-Stars\n"
 "de ZLD"
 
 #. ID 116, Line 1154
 msgid ""
+"ZLD-Mall-1\n"
+"by ZLD"
+msgstr ""
+"ZLD-Mall-1\n"
+"de ZLD"
+
+#. ID 116, Line 1159
+msgid ""
+"ZLD-ErrorScreen\n"
+"by ZLD"
+msgstr ""
+"ZLD-ErrorScreen\n"
+"de ZLD"
+
+#. ID 116, Line 1164
+msgid ""
 "ZLD-Mall_SAFE\n"
 "by ZLD"
 msgstr ""
 "ZLD-Mall_SAFE\n"
 "de ZLD"
 
-#. ID 116, Line 1159
+#. ID 116, Line 1169
 msgid ""
 "maple-whistle\n"
 "by maple"
@@ -2384,7 +2410,7 @@ msgstr ""
 "maple-whistle\n"
 "de maple"
 
-#. ID 116, Line 1164
+#. ID 116, Line 1174
 msgid ""
 "QMark-BubblesAmb\n"
 "by QMark"
@@ -2392,39 +2418,39 @@ msgstr ""
 "QMark-BubblesAmb\n"
 "de QMark"
 
-#. ID 116, Line 1169
-msgid ""
-"fd-title2\n"
-"by FD"
-msgstr ""
-"fd-title2\n"
-"de FD"
-
-#. ID 116, Line 1174
-msgid ""
-"julius-foxfortress\n"
-"by julius"
-msgstr ""
-"julius-foxfortress\n"
-"de julius"
-
 #. ID 116, Line 1179
 msgid ""
-"julius-throneroom\n"
-"by julius"
+"fd-title2\n"
+"by patbytes"
 msgstr ""
-"julius-throneroom\n"
-"de julius"
+"fd-title2\n"
+"de patbytes"
 
 #. ID 116, Line 1184
 msgid ""
+"julius-foxfortress\n"
+"by julius"
+msgstr ""
+"julius-foxfortress\n"
+"de julius"
+
+#. ID 116, Line 1189
+msgid ""
+"julius-throneroom\n"
+"by julius"
+msgstr ""
+"julius-throneroom\n"
+"de julius"
+
+#. ID 116, Line 1194
+msgid ""
 "julius-submergedchains\n"
 "by julius"
 msgstr ""
 "julius-submergedchains\n"
 "de julius"
 
-#. ID 116, Line 1189
+#. ID 116, Line 1199
 msgid ""
 "Nexus-den of the dead\n"
 "by Nexus"
@@ -2432,127 +2458,127 @@ msgstr ""
 "Nexus-den of the dead\n"
 "de Nexus"
 
-#. ID 116, Line 1194
-msgid ""
-"fd-003f\n"
-"by FD"
-msgstr ""
-"fd-003f\n"
-"de FD"
-
-#. ID 116, Line 1199
-msgid ""
-"HRTDRN-green borderline\n"
-"by HRTDRN"
-msgstr ""
-"HRTDRN-green borderline\n"
-"de HRTDRN"
-
 #. ID 116, Line 1204
 msgid ""
-"HRTDRN-RunBGM\n"
-"by HRTDRN"
+"fd-003f\n"
+"by patbytes"
 msgstr ""
-"HRTDRN-RunBGM\n"
-"de HRTDRN"
+"fd-003f\n"
+"de patbytes"
 
 #. ID 116, Line 1209
 msgid ""
-"HRTDRN-star lake\n"
+"HRTDRN-green borderline\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-star lake\n"
+"HRTDRN-green borderline\n"
 "de HRTDRN"
 
 #. ID 116, Line 1214
 msgid ""
-"HRTDRN-knight world\n"
+"HRTDRN-RunBGM\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-knight world\n"
+"HRTDRN-RunBGM\n"
 "de HRTDRN"
 
 #. ID 116, Line 1219
 msgid ""
-"HRTDRN-CrystalCaves\n"
+"HRTDRN-star lake\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-CrystalCaves\n"
+"HRTDRN-star lake\n"
 "de HRTDRN"
 
 #. ID 116, Line 1224
 msgid ""
-"HRTDRN-lakes\n"
+"HRTDRN-knight world\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-lakes\n"
+"HRTDRN-knight world\n"
 "de HRTDRN"
 
 #. ID 116, Line 1229
 msgid ""
-"HRTDRN-Secret Woods\n"
+"HRTDRN-CrystalCaves\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-Secret Woods\n"
+"HRTDRN-CrystalCaves\n"
 "de HRTDRN"
 
 #. ID 116, Line 1234
 msgid ""
-"HRTDRN-Realm of Giants\n"
+"HRTDRN-lakes\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-Realm of Giants\n"
+"HRTDRN-lakes\n"
 "de HRTDRN"
 
 #. ID 116, Line 1239
 msgid ""
-"HRTDRN-Long Forgotten Depths\n"
+"HRTDRN-Secret Woods\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-Long Forgotten Depths\n"
+"HRTDRN-Secret Woods\n"
 "de HRTDRN"
 
 #. ID 116, Line 1244
 msgid ""
-"HRTDRN-monstrous hall\n"
+"HRTDRN-Realm of Giants\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-monstrous hall\n"
+"HRTDRN-Realm of Giants\n"
 "de HRTDRN"
 
 #. ID 116, Line 1249
 msgid ""
-"HRTDRN-henderson Lake\n"
+"HRTDRN-Long Forgotten Depths\n"
 "by HRTDRN"
 msgstr ""
-"HRTDRN-henderson Lake\n"
+"HRTDRN-Long Forgotten Depths\n"
 "de HRTDRN"
 
 #. ID 116, Line 1254
 msgid ""
+"HRTDRN-monstrous hall\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-monstrous hall\n"
+"de HRTDRN"
+
+#. ID 116, Line 1259
+msgid ""
+"HRTDRN-henderson Lake\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-henderson Lake\n"
+"de HRTDRN"
+
+#. ID 116, Line 1264
+msgid ""
 "HRTDRN-Short Star Lake Loop\n"
 "by HRTDRN"
 msgstr ""
 "HRTDRN-Short Star Lake Loop\n"
 "de HRTDRN"
 
-#. ID 116, Line 1259
-msgid ""
-"Ethereal Blossom v1\n"
-"by Distance"
-msgstr ""
-"Ethereal Blossom v1\n"
-"de Distance"
-
-#. ID 116, Line 1264
-msgid ""
-"Synthwave Central v2\n"
-"by Distance"
-msgstr ""
-"Synthwave Central v2\n"
-"de Distance"
-
 #. ID 116, Line 1269
+msgid ""
+"Ethereal Blossom v1\n"
+"by Distance"
+msgstr ""
+"Ethereal Blossom v1\n"
+"de Distance"
+
+#. ID 116, Line 1274
+msgid ""
+"Synthwave Central v2\n"
+"by Distance"
+msgstr ""
+"Synthwave Central v2\n"
+"de Distance"
+
+#. ID 116, Line 1279
 msgid ""
 "BluBitSong\n"
 "by BluBiscuit"
@@ -2560,87 +2586,87 @@ msgstr ""
 "BluBitSong\n"
 "de BluBiscuit"
 
-#. ID 116, Line 1274
-msgid ""
-"Broken Seagull A\n"
-"by Distance"
-msgstr ""
-"Broken Seagull A\n"
-"de Distance"
-
-#. ID 116, Line 1279
-msgid ""
-"Broken Seagull B\n"
-"by Distance"
-msgstr ""
-"Broken Seagull B\n"
-"de Distance"
-
 #. ID 116, Line 1284
 msgid ""
-"Bubble Lounge v2\n"
+"Broken Seagull A\n"
 "by Distance"
 msgstr ""
-"Bubble Lounge v2\n"
+"Broken Seagull A\n"
 "de Distance"
 
 #. ID 116, Line 1289
 msgid ""
-"Heaven Is A Compressed Place\n"
+"Broken Seagull B\n"
 "by Distance"
 msgstr ""
-"Heaven Is A Compressed Place\n"
+"Broken Seagull B\n"
 "de Distance"
 
 #. ID 116, Line 1294
 msgid ""
-"Distance-TransitionBubbles\n"
+"Bubble Lounge v2\n"
 "by Distance"
 msgstr ""
-"Distance-TransitionBubbles\n"
+"Bubble Lounge v2\n"
 "de Distance"
 
 #. ID 116, Line 1299
 msgid ""
-"Distance-Berdplace\n"
+"Heaven Is A Compressed Place\n"
 "by Distance"
 msgstr ""
-"Distance-Berdplace\n"
+"Heaven Is A Compressed Place\n"
 "de Distance"
 
 #. ID 116, Line 1304
 msgid ""
-"Distance-ShakyHouse\n"
+"Distance-TransitionBubbles\n"
 "by Distance"
 msgstr ""
-"Distance-ShakyHouse\n"
+"Distance-TransitionBubbles\n"
 "de Distance"
 
 #. ID 116, Line 1309
 msgid ""
-"Distance-HazevilleB\n"
+"Distance-Berdplace\n"
 "by Distance"
 msgstr ""
-"Distance-HazevilleB\n"
+"Distance-Berdplace\n"
 "de Distance"
 
 #. ID 116, Line 1314
 msgid ""
-"Distance-Brrreeze\n"
+"Distance-ShakyHouse\n"
 "by Distance"
 msgstr ""
-"Distance-Brrreeze\n"
+"Distance-ShakyHouse\n"
 "de Distance"
 
 #. ID 116, Line 1319
 msgid ""
+"Distance-HazevilleB\n"
+"by Distance"
+msgstr ""
+"Distance-HazevilleB\n"
+"de Distance"
+
+#. ID 116, Line 1324
+msgid ""
+"Distance-Brrreeze\n"
+"by Distance"
+msgstr ""
+"Distance-Brrreeze\n"
+"de Distance"
+
+#. ID 116, Line 1329
+msgid ""
 "Distance-IncomingCategory\n"
 "by Distance"
 msgstr ""
 "Distance-IncomingCategory\n"
 "de Distance"
 
-#. ID 116, Line 1324
+#. ID 116, Line 1334
 msgid ""
 "arcturus-recovery\n"
 "by arcturus"
@@ -2648,95 +2674,95 @@ msgstr ""
 "arcturus-recovery\n"
 "de arcturus"
 
-#. ID 116, Line 1329
-msgid ""
-"ForestFestivalOrator\n"
-"by Killbot"
-msgstr ""
-"ForestFestivalOrator\n"
-"de Killbot"
-
-#. ID 116, Line 1334
-msgid ""
-"ForestFestivalOracle\n"
-"by Killbot"
-msgstr ""
-"ForestFestivalOracle\n"
-"de Killbot"
-
 #. ID 116, Line 1339
 msgid ""
-"ForestFestivalPosters\n"
+"ForestFestivalOrator\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalPosters\n"
+"ForestFestivalOrator\n"
 "de Killbot"
 
 #. ID 116, Line 1344
 msgid ""
-"ForestFestivalDressing\n"
+"ForestFestivalOracle\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalDressing\n"
+"ForestFestivalOracle\n"
 "de Killbot"
 
 #. ID 116, Line 1349
 msgid ""
-"ForestFestivalGod\n"
+"ForestFestivalPosters\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalGod\n"
+"ForestFestivalPosters\n"
 "de Killbot"
 
 #. ID 116, Line 1354
 msgid ""
-"ForestFestivalEmpty\n"
+"ForestFestivalDressing\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalEmpty\n"
+"ForestFestivalDressing\n"
 "de Killbot"
 
 #. ID 116, Line 1359
 msgid ""
-"ForestFestivalProcession\n"
+"ForestFestivalGod\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalProcession\n"
+"ForestFestivalGod\n"
 "de Killbot"
 
 #. ID 116, Line 1364
 msgid ""
-"ForestFestivalSpin\n"
+"ForestFestivalEmpty\n"
 "by Killbot"
 msgstr ""
-"ForestFestivalSpin\n"
+"ForestFestivalEmpty\n"
 "de Killbot"
 
 #. ID 116, Line 1369
 msgid ""
+"ForestFestivalProcession\n"
+"by Killbot"
+msgstr ""
+"ForestFestivalProcession\n"
+"de Killbot"
+
+#. ID 116, Line 1374
+msgid ""
+"ForestFestivalSpin\n"
+"by Killbot"
+msgstr ""
+"ForestFestivalSpin\n"
+"de Killbot"
+
+#. ID 116, Line 1379
+msgid ""
 "ForestFestivalWorks\n"
 "by Killbot"
 msgstr ""
 "ForestFestivalWorks\n"
 "de Killbot"
 
-#. ID 116, Line 1374
-msgid ""
-"arcturus-abandonedhouse\n"
-"by arcturus"
-msgstr ""
-"arcturus-abandonedhouse\n"
-"de arcturus"
-
-#. ID 116, Line 1379
-msgid ""
-"arcturus-dinky\n"
-"by arcturus"
-msgstr ""
-"arcturus-dinky\n"
-"de arcturus"
-
 #. ID 116, Line 1384
+msgid ""
+"arcturus-abandonedhouse\n"
+"by arcturus"
+msgstr ""
+"arcturus-abandonedhouse\n"
+"de arcturus"
+
+#. ID 116, Line 1389
+msgid ""
+"arcturus-dinky\n"
+"by arcturus"
+msgstr ""
+"arcturus-dinky\n"
+"de arcturus"
+
+#. ID 116, Line 1394
 msgid ""
 "loop_117\n"
 "Stock sound"
@@ -2744,71 +2770,71 @@ msgstr ""
 "loop_117\n"
 "Sunet de Stoc"
 
-#. ID 116, Line 1390
-msgid ""
-"BellWoods\n"
-"by Killbot"
-msgstr ""
-"BellWoods\n"
-"de Killbot"
-
-#. ID 116, Line 1395
-msgid ""
-"BellWoods2\n"
-"by Killbot"
-msgstr ""
-"BellWoods2\n"
-"de Killbot"
-
 #. ID 116, Line 1400
 msgid ""
-"BellWoods3\n"
+"BellWoods\n"
 "by Killbot"
 msgstr ""
-"BellWoods3\n"
+"BellWoods\n"
 "de Killbot"
 
 #. ID 116, Line 1405
 msgid ""
-"BellWoods4\n"
+"BellWoods2\n"
 "by Killbot"
 msgstr ""
-"BellWoods4\n"
+"BellWoods2\n"
 "de Killbot"
 
 #. ID 116, Line 1410
 msgid ""
+"BellWoods3\n"
+"by Killbot"
+msgstr ""
+"BellWoods3\n"
+"de Killbot"
+
+#. ID 116, Line 1415
+msgid ""
+"BellWoods4\n"
+"by Killbot"
+msgstr ""
+"BellWoods4\n"
+"de Killbot"
+
+#. ID 116, Line 1420
+msgid ""
 "BellWoods5\n"
 "by Killbot"
 msgstr ""
 "BellWoods5\n"
-"de Killbot"
-
-#. ID 116, Line 1418
-msgid ""
-"BellWoods6\n"
-"by Killbot"
-msgstr ""
-"BellWoods6\n"
-"de Killbot"
-
-#. ID 116, Line 1423
-msgid ""
-"BellWoods7\n"
-"by Killbot"
-msgstr ""
-"BellWoods7\n"
 "de Killbot"
 
 #. ID 116, Line 1428
 msgid ""
+"BellWoods6\n"
+"by Killbot"
+msgstr ""
+"BellWoods6\n"
+"de Killbot"
+
+#. ID 116, Line 1433
+msgid ""
+"BellWoods7\n"
+"by Killbot"
+msgstr ""
+"BellWoods7\n"
+"de Killbot"
+
+#. ID 116, Line 1438
+msgid ""
 "BellWoods8\n"
 "by Killbot"
 msgstr ""
 "BellWoods8\n"
 "de Killbot"
 
-#. ID 116, Line 1433
+#. ID 116, Line 1443
 msgid ""
 "BellWoods9\n"
 "by Killbot"
@@ -2816,7 +2842,7 @@ msgstr ""
 "BellWoods9\n"
 "de Killbot"
 
-#. ID 116, Line 1440
+#. ID 116, Line 1450
 msgid ""
 "Distance-LargeCloset\n"
 "by Distance"
@@ -2824,39 +2850,39 @@ msgstr ""
 "Distance-LargeCloset\n"
 "de Distance"
 
-#. ID 116, Line 1445
-msgid ""
-"arcturus_book\n"
-"by arcturus"
-msgstr ""
-"arcturus_book\n"
-"de arcturus"
-
-#. ID 116, Line 1450
-msgid ""
-"arcturus_quiet\n"
-"by arcturus"
-msgstr ""
-"arcturus_quiet\n"
-"de arcturus"
-
 #. ID 116, Line 1455
 msgid ""
-"ForestTGardenRadioSecret\n"
-"by Killbot"
+"arcturus_book\n"
+"by arcturus"
 msgstr ""
-"ForestTGardenRadioSecret\n"
-"de Killbot"
+"arcturus_book\n"
+"de arcturus"
 
 #. ID 116, Line 1460
 msgid ""
+"arcturus_quiet\n"
+"by arcturus"
+msgstr ""
+"arcturus_quiet\n"
+"de arcturus"
+
+#. ID 116, Line 1465
+msgid ""
+"ForestTGardenRadioSecret\n"
+"by Killbot"
+msgstr ""
+"ForestTGardenRadioSecret\n"
+"de Killbot"
+
+#. ID 116, Line 1470
+msgid ""
 "KillbotJadeUI\n"
 "by Killbot"
 msgstr ""
 "KillbotJadeUI\n"
 "de Killbot"
 
-#. ID 116, Line 1465
+#. ID 116, Line 1475
 msgid ""
 "KillbotCeramicBeach\n"
 "by Killbot"
@@ -2864,7 +2890,7 @@ msgstr ""
 "KillbotCeramicBeach\n"
 "de Killbot"
 
-#. ID 116, Line 1470
+#. ID 116, Line 1480
 msgid ""
 "FredericChopin-PreludeInEMinor\n"
 "in the public domain\n"
@@ -2872,7 +2898,7 @@ msgid ""
 "arranged by Jacob Pearl"
 msgstr ""
 
-#. ID 116, Line 1477
+#. ID 116, Line 1487
 msgid ""
 "plush1\n"
 "by sleep_eternal"
@@ -2880,7 +2906,7 @@ msgstr ""
 "plush1\n"
 "de sleep_eternal"
 
-#. ID 116, Line 1482
+#. ID 116, Line 1492
 msgid ""
 "Distance-Elevendous\n"
 "by Distance"
@@ -2888,71 +2914,71 @@ msgstr ""
 "Distance-Elevendous\n"
 "de Distance"
 
-#. ID 116, Line 1487
+#. ID 116, Line 1497
 msgid ""
 "arcturus_23\n"
 "by arcturus"
 msgstr ""
 "arcturus_23\n"
 "de arcturus"
-
-#. ID 116, Line 1492
-msgid ""
-"nexus_limin1_1_LHZ\n"
-"by Nexus"
-msgstr ""
-"nexus_limin1_1_LHZ\n"
-"de Nexus"
-
-#. ID 116, Line 1497
-msgid ""
-"nexus_limin1_2_LHZ\n"
-"by Nexus"
-msgstr ""
-"nexus_limin1_2_LHZ\n"
-"de Nexus"
 
 #. ID 116, Line 1502
 msgid ""
+"nexus_limin1_1_LHZ\n"
+"by Nexus"
+msgstr ""
+"nexus_limin1_1_LHZ\n"
+"de Nexus"
+
+#. ID 116, Line 1507
+msgid ""
+"nexus_liminality4\n"
+"by Nexus"
+msgstr ""
+"nexus_liminality4\n"
+"de Nexus"
+
+#. ID 116, Line 1512
+msgid ""
 "arcturus_firework\n"
 "by arcturus"
 msgstr ""
 "arcturus_firework\n"
 "de arcturus"
 
-#. ID 116, Line 1507
-msgid ""
-"EBroxas-BGM-2\n"
-"by EBroxas72"
-msgstr ""
-"EBroxas-BGM-2\n"
-"de EBroxas72"
-
-#. ID 116, Line 1512
-msgid ""
-"EBroxas-BGM-1\n"
-"by EBroxas72"
-msgstr ""
-"EBroxas-BGM-1\n"
-"de EBroxas72"
-
 #. ID 116, Line 1517
 msgid ""
-"EBroxas72-rainbow2\n"
+"EBroxas-BGM-2\n"
 "by EBroxas72"
 msgstr ""
-"EBroxas72-rainbow2\n"
+"EBroxas-BGM-2\n"
 "de EBroxas72"
 
 #. ID 116, Line 1522
 msgid ""
+"EBroxas-BGM-1\n"
+"by EBroxas72"
+msgstr ""
+"EBroxas-BGM-1\n"
+"de EBroxas72"
+
+#. ID 116, Line 1527
+msgid ""
+"EBroxas72-rainbow2\n"
+"by EBroxas72"
+msgstr ""
+"EBroxas72-rainbow2\n"
+"de EBroxas72"
+
+#. ID 116, Line 1532
+msgid ""
 "Court by slowed down\n"
 "by EBroxas72"
 msgstr ""
 "Court by slowed down\n"
 "de EBroxas72"
 
-#. ID 116, Line 1528
+#. ID 116, Line 1538
 msgid ""
 "EBroxas72-Caregiver\n"
 "by EBroxas72"
@@ -2960,13 +2986,297 @@ msgstr ""
 "EBroxas72-Caregiver\n"
 "de EBroxas72"
 
-#. ID 116, Line 1533
+#. ID 116, Line 1543
 msgid ""
 "EBroxas-Caregiver-musicbox\n"
 "by EBroxas72"
 msgstr ""
 "EBroxas-Caregiver-musicbox\n"
 "de EBroxas72"
+
+#. ID 116, Line 1550
+msgid ""
+"nexus_liminal3_LHZ\n"
+"by Nexus"
+msgstr ""
+"nexus_liminal3_LHZ\n"
+"de Nexus"
+
+#. ID 116, Line 1555
+msgid ""
+"nexus-jumpjumpjumpjump\n"
+"by Nexus"
+msgstr ""
+"nexus-jumpjumpjumpjump\n"
+"de Nexus"
+
+#. ID 116, Line 1560
+msgid ""
+"fd-newshard\n"
+"by patbytes"
+msgstr ""
+"fd-newshard\n"
+"de patbytes"
+
+#. ID 116, Line 1565
+msgid ""
+"nexus-bgm002\n"
+"by Nexus"
+msgstr ""
+"nexus-bgm002\n"
+"de Nexus"
+
+#. ID 116, Line 1570
+msgid ""
+"nexus_libre2\n"
+"by Nexus"
+msgstr ""
+"nexus_libre2\n"
+"de Nexus"
+
+#. ID 116, Line 1575
+msgid ""
+"nexus-all hope is lost\n"
+"by Nexus"
+msgstr ""
+"nexus-all hope is lost\n"
+"de Nexus"
+
+#. ID 116, Line 1580
+msgid ""
+"beams1\n"
+"by sleep_eternal"
+msgstr ""
+"beams1\n"
+"de sleep_eternal"
+
+#. ID 116, Line 1585
+msgid ""
+"nexus-liminal5\n"
+"by Nexus"
+msgstr ""
+"nexus-liminal5\n"
+"de Nexus"
+
+#. ID 116, Line 1590
+msgid ""
+"coolkid_pathaway\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_pathaway\n"
+"de CoolKid95"
+
+#. ID 116, Line 1595
+msgid ""
+"coolkid_flowerfield\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_flowerfield\n"
+"de CoolKid95"
+
+#. ID 116, Line 1600
+msgid ""
+"coolkid_intothedepths\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_intothedepths\n"
+"de CoolKid95"
+
+#. ID 116, Line 1605
+msgid ""
+"Distance-Raaain\n"
+"by Distance"
+msgstr ""
+"Distance-Raaain\n"
+"de Distance"
+
+#. ID 116, Line 1610
+msgid ""
+"coolkid_desertion\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_desertion\n"
+"de CoolKid95"
+
+#. ID 116, Line 1615
+msgid ""
+"mantrabeeg_shoegaze\n"
+"by MantraBeeg"
+msgstr ""
+"mantrabeeg_shoegaze\n"
+"de MantraBeeg"
+
+#. ID 116, Line 1620
+msgid ""
+"Distance-HazevilleA\n"
+"by Distance"
+msgstr ""
+"Distance-HazevilleA\n"
+"de Distance"
+
+#. ID 116, Line 1625
+msgid ""
+"coolkid_street\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_street\n"
+"de CoolKid95"
+
+#. ID 116, Line 1630
+msgid ""
+"coolkid_whoami\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_whoami\n"
+"de CoolKid95"
+
+#. ID 116, Line 1635
+msgid ""
+"fd-title-corrupt\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+"fd-title-corrupt\n"
+"de patbytes, remix de CoolKid95"
+
+#. ID 116, Line 1640
+msgid ""
+"fd-coolkid-unsafe\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+"fd-coolkid-unsafe\n"
+"de patbytes, remix de CoolKid95"
+
+#. ID 116, Line 1646
+msgid ""
+"coolkid_runpre\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_runpre\n"
+"de CoolKid95"
+
+#. ID 116, Line 1651
+msgid ""
+"COOLKID_RUN\n"
+"by CoolKid95"
+msgstr ""
+"COOLKID_RUN\n"
+"de CoolKid95"
+
+#. ID 116, Line 1658
+msgid ""
+"coolkid_oh\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_oh\n"
+"de CoolKid95"
+
+#. ID 116, Line 1664
+msgid ""
+"coolkid_balconyofmemories\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_balconyofmemories\n"
+"de CoolKid95"
+
+#. ID 116, Line 1669
+msgid ""
+"coolkid_gardenofmemories\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_gardenofmemories\n"
+"de CoolKid95"
+
+#. ID 116, Line 1676
+msgid ""
+"coolkid_window\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_window\n"
+"de CoolKid95"
+
+#. ID 116, Line 1681
+msgid ""
+"coolkid_memories\n"
+"by CoolKid95"
+msgstr ""
+"coolkid_memories\n"
+"de CoolKid95"
+
+#. ID 116, Line 1686
+msgid ""
+"HRTDRN-remix of old theme\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-remix of old theme\n"
+"de HRTDRN"
+
+#. ID 116, Line 1692
+msgid ""
+"HRTDRN-autumn loop for uneven dream\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-autumn loop for uneven dream\n"
+"de HRTDRN"
+
+#. ID 116, Line 1697
+msgid ""
+"HRTDRN-autumn loop no synth\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-autumn loop no synth\n"
+"de HRTDRN"
+
+#. ID 116, Line 1704
+msgid ""
+"HRTDRN-jungle temple wip\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-jungle temple wip\n"
+"de HRTDRN"
+
+#. ID 116, Line 1709
+msgid ""
+"HRTDRN-BEAUTIFUL BUT UNSETTLING\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-BEAUTIFUL BUT UNSETTLING\n"
+"de HRTDRN"
+
+#. ID 116, Line 1714
+msgid ""
+"HRTDRN-westwood\n"
+"by HRTDRN"
+msgstr ""
+"HRTDRN-westwood\n"
+"de HRTDRN"
+
+#. ID 116, Line 1719
+msgid ""
+"arcturus-moderatelyspooky\n"
+"by arcturus"
+msgstr ""
+"arcturus-moderatelyspooky\n"
+"de arcturus"
+
+#. ID 116, Line 1724
+msgid ""
+"lights-flicker-on-and-some-\n"
+"electrical-noises-33079\n"
+"\n"
+"Stock sound"
+msgstr ""
+"lights-flicker-on-and-some-\n"
+"electrical-noises-33079\n"
+"\n"
+"Sunet de Stoc"
+
+#. ID 116, Line 1731
+msgid ""
+"fd-296_05_rev\n"
+"by patbytes, remix by CoolKid95"
+msgstr ""
+"fd-296_05_rev\n"
+"de patbytes, remix de CoolKid95"
 
 #. ID 123, Line 10
 msgid "Locking BGM \\v[2297], variation \\v[2298]."
@@ -2983,12 +3293,18 @@ msgstr ""
 "Momentan te joci cu un save vechi!\n"
 "Se ajustează datele..."
 
-#. ID 125, Line 98
+#. ID 125, Line 101
 msgid ""
 "Some wallpapers have been replaced.\n"
 "Adjusting..."
 msgstr ""
 
-#. ID 125, Line 127
+#. ID 125, Line 128
+msgid ""
+"Some wallpapers have been replaced again.\n"
+"Adjusting..."
+msgstr ""
+
+#. ID 125, Line 153
 msgid "Save update complete!"
 msgstr "Actualizare completă!"

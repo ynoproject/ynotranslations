@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 1
 #. ID 5
@@ -36,23 +36,23 @@ msgstr "co ld"
 #. ID 5
 msgctxt "actors.title"
 msgid "COLD(sign"
-msgstr ""
+msgstr "COLD(sejuk"
 
 #. ID 10
 #. ID 11
 msgctxt "actors.name"
 msgid "A"
-msgstr ""
+msgstr "冷"
 
 #. ID 10
 msgctxt "actors.title"
 msgid "A"
-msgstr ""
+msgstr "冷"
 
 #. ID 11
 msgctxt "actors.title"
 msgid "AAAAAAAAAAAA"
-msgstr ""
+msgstr "冷冷冷冷冷冷冷冷冷冷冷冷"
 
 #. ID 20
 msgctxt "actors.name"
@@ -63,23 +63,23 @@ msgstr ""
 #. ID 5
 msgctxt "skills.name"
 msgid "wake up"
-msgstr "co ld"
+msgstr "fr io"
 
 #. ID 1
 #. ID 5
 msgctxt "skills.description"
 msgid "i must to wake up..."
-msgstr "COLD co..."
+msgstr "FRIGORO fr..."
 
 #. ID 2
 msgctxt "skills.name"
 msgid "COLD"
-msgstr "COLD"
+msgstr "KULDE"
 
 #. ID 2
 msgctxt "skills.description"
 msgid "COLD."
-msgstr "COLD."
+msgstr "IETE."
 
 #. ID 1
 msgctxt "items.name"
@@ -94,7 +94,7 @@ msgstr ""
 #. ID 2
 msgctxt "items.name"
 msgid "[asphyxia]"
-msgstr "[cold]"
+msgstr "[jemiai]"
 
 #. ID 2
 #. ID 3
@@ -113,147 +113,147 @@ msgstr ""
 #. ID 3
 msgctxt "items.name"
 msgid "[deceitful]"
-msgstr "[cold]"
+msgstr "[chlad]"
 
 #. ID 4
 msgctxt "items.name"
 msgid "[innocence]"
-msgstr "[cold]"
+msgstr "[dingin]"
 
 #. ID 5
 msgctxt "items.name"
 msgid "[senile]"
-msgstr "[cold]"
+msgstr "[сивĕлĕх]"
 
 #. ID 6
 msgctxt "items.name"
 msgid "[cowardly]"
-msgstr "[cold]"
+msgstr "[qabow]"
 
 #. ID 7
 msgctxt "items.name"
 msgid "[creative]"
-msgstr "[cold]"
+msgstr "[ftohtësia]"
 
 #. ID 8
 msgctxt "items.name"
 msgid "[marked]"
-msgstr "[cold]"
+msgstr "[ubaridi]"
 
 #. ID 9
 msgctxt "items.name"
 msgid "[mediocre]"
-msgstr "[cold]"
+msgstr "[lipot]"
 
 #. ID 10
 msgctxt "items.name"
 msgid "[flightless]"
-msgstr "[cold]"
+msgstr "[kou]"
 
 #. ID 11
 msgctxt "items.name"
 msgid "[cognitive]"
-msgstr "[cold]"
+msgstr "[fredor]"
 
 #. ID 50
 msgctxt "items.name"
 msgid "[hood]"
-msgstr "[CooLD]"
+msgstr "[추위]"
 
 #. ID 50
 msgctxt "items.description"
 msgid "cover me head, speed up bad"
-msgstr "COLD, COLD"
+msgstr "CHŁÓD"
 
 #. ID 51
 msgctxt "items.name"
 msgid "[smile]"
-msgstr "[COlD]"
+msgstr "[QABOW]"
 
 #. ID 51
 msgctxt "items.description"
 msgid "make me smile, leave sb. off"
-msgstr "COLD, CO.LD"
+msgstr "FROEDEUR"
 
 #. ID 52
 msgctxt "items.name"
 msgid "[toy box]"
-msgstr "[Co LD]"
+msgstr "[ŠALTIS]"
 
 #. ID 52
 msgctxt "items.description"
 msgid "put up toy, spin around"
-msgstr "CO LD, CO LDCO"
+msgstr "MALVARMO"
 
 #. ID 53
 msgctxt "items.name"
 msgid "[older]"
-msgstr "[Cold]"
+msgstr "[FRÍO]"
 
 #. ID 53
 msgctxt "items.description"
 msgid "me older now before"
-msgstr "COLD COL"
+msgstr "FRIDD"
 
 #. ID 54
 msgctxt "items.name"
 msgid "[tiger]"
-msgstr "[COLLLD]"
+msgstr "[LIPOT]"
 
 #. ID 54
 msgctxt "items.description"
 msgid "become a tiger!!!"
-msgstr "COLD!!!!!!"
+msgstr "FRIG!!!!!!"
 
 #. ID 55
 msgctxt "items.name"
 msgid "[snowball]"
-msgstr "[cOLLd]"
+msgstr "[LANH]"
 
 #. ID 55
 msgctxt "items.description"
 msgid "turn me snowman, make a snow"
-msgstr "COLD, COOOOOOOOOOOO"
+msgstr "HOTZ"
 
 #. ID 56
 msgctxt "items.name"
 msgid "[sign]"
-msgstr "[ColD]"
+msgstr "[SEJUK]"
 
 #. ID 56
 msgctxt "items.description"
 msgid "insert the sign, record something"
-msgstr "COL D, COCOLDLDL"
+msgstr "JEMIAI"
 
 #. ID 57
 msgctxt "items.name"
 msgid "[uniform]"
-msgstr "[CCCOLd]"
+msgstr "[KULDE]"
 
 #. ID 57
 msgctxt "items.description"
 msgid "back to school"
-msgstr "cold"
+msgstr "FRIGIDO"
 
 #. ID 58
 msgctxt "items.name"
 msgid "[basketball]"
-msgstr "[COooLdd]"
+msgstr "[FRIGORO]"
 
 #. ID 58
 msgctxt "items.description"
 msgid "i should not be here"
-msgstr "coldcoldcoldcoldcoldcoldcoldcoldcoldcoldcoldcoldcoldcoldcold"
+msgstr "DON"
 
 #. ID 59
 msgctxt "items.name"
 msgid "[A]"
-msgstr ""
+msgstr "[冷]"
 
 #. ID 59
 msgctxt "items.description"
 msgid "A"
-msgstr ""
+msgstr "冷"
 
 #. ID 99
 msgctxt "items.name"
@@ -630,11 +630,11 @@ msgstr ""
 
 msgctxt "terms.command_item"
 msgid "[COLD]"
-msgstr ""
+msgstr "[FRÍU]"
 
 msgctxt "terms.command_skill"
 msgid "//COLD//"
-msgstr ""
+msgstr "//KYLA//"
 
 msgctxt "terms.menu_equipment"
 msgid "Equipment"
@@ -646,19 +646,19 @@ msgstr ""
 
 msgctxt "terms.menu_quit"
 msgid "COLD..."
-msgstr "COLD "
+msgstr "FRED "
 
 msgctxt "terms.new_game"
 msgid "COLD "
-msgstr "COLD "
+msgstr "FRIG "
 
 msgctxt "terms.load_game"
 msgid "COLD,"
-msgstr "COLD "
+msgstr "KYLA "
 
 msgctxt "terms.exit_game"
 msgid "COLD."
-msgstr "COLD "
+msgstr "FRED "
 
 msgctxt "terms.status"
 msgid "Status"
@@ -702,7 +702,7 @@ msgstr ""
 
 msgctxt "terms.lvl_short"
 msgid "E"
-msgstr ""
+msgstr "凍"
 
 msgctxt "terms.hp_short"
 msgid "$c"

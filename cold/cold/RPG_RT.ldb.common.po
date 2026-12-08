@@ -10,44 +10,44 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 16, Line 40
 msgid "                      [hood]"
-msgstr "                     [CooLD]"
+msgstr "                       [추위]"
 
 #. ID 16, Line 45
 msgid "                      [smile]"
-msgstr "                      [COlD]"
+msgstr "                      [QABOW]"
 
 #. ID 16, Line 50
 msgid "                     [toy box]"
-msgstr "                     [Co LD]"
+msgstr "                     [ŠALTIS]"
 
 #. ID 16, Line 56
 msgid "                      [older]"
-msgstr "                      [Cold]"
+msgstr "                      [FRÍO]"
 
 #. ID 16, Line 61
 msgid "                      [tiger]"
-msgstr "                     [COLLLD]"
+msgstr "                      [LIPOT]"
 
 #. ID 16, Line 66
 msgid "                    [snowball]"
-msgstr "                     [cOLLd]"
+msgstr "                      [LANH]"
 
 #. ID 16, Line 71
 msgid "                      [sign]"
-msgstr "                      [ColD]"
+msgstr "                      [SEJUK]"
 
 #. ID 16, Line 76
 msgid "                     [uniform]"
-msgstr "                     [CCCOLd]"
+msgstr "                      [KULDE]"
 
 #. ID 16, Line 81
 msgid "                    [basketball]"
-msgstr "                    [COooLdd]"
+msgstr "                     [FRIGORO]"
 
 #. ID 16, Line 86
 msgid "                        [A]"
-msgstr "                      [A]"
+msgstr "                      [冷]"

@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-CreatedBy: LcfTrans\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. ID 1, Page 1, Line 39, Pos (10,9)
 #. Contains choice at line 2 (2 options)
@@ -23,7 +23,7 @@ msgid ""
 "COLD\n"
 "......"
 msgstr ""
-"COLD\n"
+"DINGIN\n"
 "......"
 
 #. ID 1, Page 1, Line 42, Pos (10,9)
@@ -33,8 +33,8 @@ msgstr "......"
 
 #. ID 1, Page 1, Line 43, Pos (10,9)
 msgid "......i wish you happiness."
-msgstr "......COLD"
+msgstr "......MALVARMO"
 
 #. ID 1, Page 1, Line 80, Pos (10,9)
 msgid "please, don t forget..."
-msgstr "COLD, COLD..."
+msgstr "FRIGORO, FRIGIDO..."
