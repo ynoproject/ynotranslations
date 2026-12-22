@@ -2973,7 +2973,7 @@ msgstr "Bắt đầu"
 
 msgctxt "terms.load_game"
 msgid "Dream"
-msgstr "Giấc mơ"
+msgstr "Vào giấc"
 
 msgctxt "terms.exit_game"
 msgid "Bye"
