@@ -1787,7 +1787,7 @@ msgstr "Biến thành chú kì lân."
 #. ID 30
 msgctxt "items.name"
 msgid "枕とナイトキャップ"
-msgstr "Gối và mũ ngủ"
+msgstr "Gối & Mũ ngủ"
 
 #. ID 30
 msgctxt "items.description"
